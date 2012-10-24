@@ -2,7 +2,7 @@
 ## MySQL
 ### MAMP: MySQL as an app.
 
-This is an unorthodox way to run MySQL, but possible also the easiest.
+This is an unorthodox way to run MySQL, but possibly also the easiest.
 
 1. Download and install MAMP from [this website](http://www.mamp.info/en/index.html) (No need for the Pro version). 
 1. Open the application to turn on a MySQL database (click "Start Servers").
