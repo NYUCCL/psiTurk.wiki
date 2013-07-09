@@ -2,12 +2,14 @@ Welcome to the psiTurk wiki! We hope to put some helpful documentation here in t
 
 Pages so far:
 
-- [[Download and installation]]
-
-- [[Quickstart]]
-
 - Documentation
 
-    * A page
+    * [[Download and installation]]
+
+    * [[Quickstart]]
+
+    * [[Using psiturk.js]]
+
+- [[Example experiments]]
 
 - [[Macintosh Configuration]]
