@@ -8,6 +8,6 @@ Pages so far:
 
 - Documentation
 
-* A
+    * A page
 
 - [[Macintosh Configuration]]
