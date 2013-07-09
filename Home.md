@@ -8,7 +8,9 @@ Pages so far:
 
     * [[Quickstart]]
 
-    * [[Using psiturk.js]]
+    * Creating a javascript experiment
+
+        * [[Using psiturk.js]]
 
 - [[Example experiments]]
 
