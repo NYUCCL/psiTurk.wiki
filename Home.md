@@ -2,13 +2,17 @@ Welcome to the psiTurk wiki! We hope to put some helpful documentation here in t
 
 Pages so far:
 
-- Documentation
+- Tutorials
 
     * [[Download and installation]]
 
     * [[Quickstart]]
 
+    * [[Using the psiTurk dashboard]]
+
     * [[Using psiturk.js]]
+
+    * [[Modifying the psiTurk experiment server]]
 
 - [[Example experiments]]
 
