@@ -2,4 +2,8 @@ Welcome to the psiTurk wiki! We hope to put some helpful documentation here in t
 
 Pages so far:
 
+- [[Download and installation]]
+
+- [[Quickstart]]
+
 - [[Macintosh Configuration]]
