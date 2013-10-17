@@ -1,0 +1,49 @@
+Welcome to psiTurk's documentation. To start, you'll first need to install psiTurk. Instructions can be found on the [[Installation]] page. Afterwards, head over to [[Quickstart]], or for a more detailed tutorial demonstrating how to setup a simple experiment with psiTurk, visit [[Up and running with the Stroop task]]. 
+
+User's Guide
+============
+
+- [[Forward]] (Anna)
+  - What is Mechanical Turk?
+  - What are workers, requesters, HITS, etc.?
+  - What kinds of people do I have access to?
+  - What is psiTurk and why is this better than just using AMT?
+  - Do I have to learn to code?
+  - What common issues arise?
+- [[Installation]] (Todd)
+  - [[Mac]]
+  - [[Linux]]
+  - [[Cloud-based]]
+- [[Quickstart]]
+- [[Step-by-step tutorials]]
+  - [[Up and running with the Stroop task]] (Todd)
+  - [[Decomposing the Stroop task]]
+- [[Anatomy of a project]]
+  - File structure
+  - Roles and relationships
+- [[Configuring psiTurk]] (Jay)
+  * [[Database]]
+  * [[Dashboard]]
+  * [[Config.txt]]
+- [[Recording and saving data]] (Doug)
+- [[Crediting participants]] (Jay)
+  - [[How much should I pay?]]
+  - [[Via dashboard]]
+  - [[Via AMT site]]
+- [[Basics and/or references on external libraries]]
+  - [[JQuery]]
+  - [[Underscore]]
+  - [[Backbone]]
+- [[FAQ]]
+
+API Reference (Doug)
+====================
+
+* [[psiturk.taskdata]]
+  - .get()
+* [[psiturk.recordTrialData]]
+* [[psiturk.recordUnstructuredData]]
+* [[psiturk.saveData]]
+* [[psiturk.finishInstructions]]
+* [[psiturk.teardown]]
+* Others?
