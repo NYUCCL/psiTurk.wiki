@@ -11,12 +11,17 @@ User's Guide
 - [[Quickstart]]
 - [[Step-by-step tutorials]]
   - [[Up and running with the Stroop task]] (Todd)
-  - Decomposing the Stroop task
+  - [[Decomposing the Stroop task]]
 - [[Anatomy of a project]]
 - [[Configuring psiTurk]] (Jay)
 - [[Recording and saving data]] (Doug)
 - [[Crediting participants]]
+  - [[Credit via dashboard]]
+  - [[Credit via AMT site]]
 - [[Basics and/or references on external libraries]]
+  - [[JQuery]]
+  - [[Underscore]]
+  - [[Backbone]]
 - [[FAQ]]
 
 API Reference (Doug)
