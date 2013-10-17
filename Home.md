@@ -5,17 +5,11 @@ User's Guide
 
 - [[Forward]] (Anna)
   - What is Mechanical Turk?
-  - Terminology: What are workers, requesters, HITS, etc.
-  - How are payments done?
-  - How much should I pay?
+  - What are workers, requesters, HITS, etc.?
   - What kinds of people do I have access to?
-  - How does it help me conduct research?
-  - What is psiTurk?
-  - What do I need to run it?
-  - Why is this better than just using AMT?
+  - What is psiTurk and why is this better than just using AMT?
   - Do I have to learn to code?
-  - Is it reliable?
-  - What are some common problems?
+  - What common issues arise?
 - [[Installation]] (Todd)
   - [[Mac]]
   - [[Linux]]
@@ -25,9 +19,15 @@ User's Guide
   - [[Up and running with the Stroop task]] (Todd)
   - [[Decomposing the Stroop task]]
 - [[Anatomy of a project]]
+  - File structure
+  - Roles and relationships
 - [[Configuring psiTurk]] (Jay)
+  * [[Database]]
+  * [[Dashboard]]
+  * [[Config.txt]]
 - [[Recording and saving data]] (Doug)
 - [[Crediting participants]]
+  - [[How much should I pay?]]
   - [[Via dashboard]]
   - [[Via AMT site]]
 - [[Basics and/or references on external libraries]]
