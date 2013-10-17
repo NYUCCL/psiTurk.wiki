@@ -28,7 +28,4 @@ API Reference (Doug)
 * [[psiturk.finishInstructions]]
 * [[psiturk.teardown]]
 * Others?
-- Crediting participants
-- Basics usage of external libraries
-- FAQs
 
