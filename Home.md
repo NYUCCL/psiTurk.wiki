@@ -7,9 +7,11 @@ User's Guide
 - [[Installation]] (Todd)
   - [[Mac]]
   - [[Linux]]
+  - Clound-based
 - [[Quickstart]]
 - [[Step-by-step tutorials]]
   - [[Up and running with the Stroop task]] (Todd)
+  - Decomposing the Stroop task
 - [[Anatomy of a project]]
 - [[Configuring psiTurk]] (Jay)
 - [[Recording and saving data]] (Doug)
