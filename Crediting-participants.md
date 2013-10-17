@@ -1,2 +1,2 @@
-- Dashboard
-- Directly on AMT site
+- [[Credit via dashboard]]
+- [[Credit via AMT site]]
