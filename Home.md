@@ -26,7 +26,7 @@ User's Guide
   * [[Dashboard]]
   * [[Config.txt]]
 - [[Recording and saving data]] (Doug)
-- [[Crediting participants]]
+- [[Crediting participants]] (Jay)
   - [[How much should I pay?]]
   - [[Via dashboard]]
   - [[Via AMT site]]
