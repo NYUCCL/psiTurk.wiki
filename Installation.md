@@ -1,11 +1,5 @@
-* Mac
-  - XCode
-  - (Enthought Canopy?)
-  - git
-  - pip
-* Linux
-  - git
-  - pip
+* [[Mac]]
+* [[Linux]]
 * Windows
   - Ut oh...
 * Cloud-based
