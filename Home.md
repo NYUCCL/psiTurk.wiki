@@ -29,7 +29,3 @@ API Reference (Doug)
 - Basics usage of external libraries
 - FAQs
 
-API Reference
-=============
-- [[Example experiments]]
-
