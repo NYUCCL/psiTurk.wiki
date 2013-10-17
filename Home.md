@@ -3,16 +3,19 @@ Welcome to the psiTurk wiki! We hope to put some helpful documentation here in t
 User's Guide
 ============
 
-0. [[Forward]] (Anna)
-1. [[Installation]] (Todd)
-2. [[Quickstart]]
-3. [[Step-by-step tutorials]]
-4. [[Anatomy of a project]]
-5. [[Configuring psiTurk]] (Jay)
-6. [[Recording and saving data]] (Doug)
-7. [[Crediting participants]]
-8. [[Basics and/or references on external libraries]]
-9. [[FAQ]]
+- [[Forward]] (Anna)
+- [[Installation]] (Todd)
+  - [[Mac]]
+  - [[Linux]]
+- [[Quickstart]]
+- [[Step-by-step tutorials]]
+  - [[Up and running with the Stroop task]] (Todd)
+- [[Anatomy of a project]]
+- [[Configuring psiTurk]] (Jay)
+- [[Recording and saving data]] (Doug)
+- [[Crediting participants]]
+- [[Basics and/or references on external libraries]]
+- [[FAQ]]
 
 API Reference (Doug)
 ====================
