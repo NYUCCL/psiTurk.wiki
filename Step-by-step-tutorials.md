@@ -1,0 +1,11 @@
+* Up and running with the Stroop task. (Todd)
+  - Load demo code
+  - Launch dashboard
+  - Setup
+    - Set URL, title, duration, ect.
+  - Launch in sandbox (for debugging)
+  - Check HIT at workersandbox.mturk.com
+  - Run self in experiment
+  - Export data in dashboard
+  - Show how to pay self
+  - Finally, show how to run live on AMT
