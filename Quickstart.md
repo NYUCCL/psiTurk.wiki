@@ -1,0 +1,4 @@
+- Sign up for AWS account.
+- Sign up for MTurk requester account.
+- Launch dashboard.
+- Launch experiment.
