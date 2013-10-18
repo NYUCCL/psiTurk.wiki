@@ -91,3 +91,33 @@ Example:
 data = ['output', condition, trialnumber, response, rt]
 psiturk.recordTrialData(data)
 ```
+
+
+<a name="recordunstructureddata" />
+### `psiturk.recordUnstructuredData(field, value)`
+
+Add a (field, value) pair to the list of unstructured data in the task data object.
+
+Example:
+
+```javascript
+psiturk.recordUnstructuredData('age', 24)
+```
+
+<a name="savedata" />
+### `psiturk.savedata([callbacks])`
+
+Sync the current psiTurk task data to the database. 
+
+An optional argument `callbacks` can provide functions to run upon success or failure of the saving. 
+
+```javascript
+psiturk.saveData({
+   success: function() { 
+      // function to run if the data is saved
+   },
+   error: function() { 
+      // function to run if there was an error
+   }
+});
+```
