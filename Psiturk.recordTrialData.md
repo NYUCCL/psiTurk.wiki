@@ -5,7 +5,7 @@
 Example:
 
 ```javascript
-# data comprised of some list of variables of varying types
+// data comprised of some list of variables of varying types
 data = ['output', condition, trialnumber, response, rt]
 psiturk.recordTrialData(data)
 ```
