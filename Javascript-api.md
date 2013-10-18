@@ -53,3 +53,41 @@ psiturk.preLoadPages(['instructions.html', 'block1.html', 'block2.html'])
 $('body').html(psiturk.getPage('block1.html'))
 
 ```
+
+<a name="getpage" />
+### `psiturk.getPage(pagename)`
+
+Retrieve a stored HTML object that has been preloaded using `psiturk.preLoadPages`.
+
+
+<a name="showpage" />
+### `psiturk.showPage(pagename)`
+
+Set the `BODY` content using an HTML object that has been preloaded using `psiturk.preloadPages`.
+
+Example:
+```javascript
+psiturk.preloadPages(['instructions.html', 'block1.html', 'block2.html');
+
+psiturk.showPage('instructions.html');
+
+```
+
+<a name="preloadimages" />
+### `psiturk.preloadImages(imagelist)`
+
+Cache each image in `imagelist` for use later.
+
+
+<a name="recordtrialdata" />
+### `recordTrialData(array)`
+
+Add a single line of data (an array with any number of entries and any type) to the psiturk object. Using this will *not* save this data to the server, for that you must still call `psiturk.saveData()`.
+
+Example:
+
+```javascript
+// data comprised of some list of variables of varying types
+data = ['output', condition, trialnumber, response, rt]
+psiturk.recordTrialData(data)
+```
