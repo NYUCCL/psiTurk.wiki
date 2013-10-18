@@ -40,7 +40,6 @@ API Reference (Doug)
 ====================
 
 - Javascript API
-   * [[Overview of psiturk.js and the PsiTurk object]]
    * [[psiturk.taskdata]]
      - .get()
    * [[psiturk.recordTrialData]]
