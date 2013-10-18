@@ -80,7 +80,7 @@ Cache each image in `imagelist` for use later.
 
 
 <a name="recordtrialdata" />
-### `recordTrialData(array)`
+### `psiturk.recordTrialData(array)`
 
 Add a single line of data (an array with any number of entries and any type) to the psiturk object. Using this will *not* save this data to the server, for that you must still call `psiturk.saveData()`.
 
