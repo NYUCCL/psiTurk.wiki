@@ -4,7 +4,7 @@ When **psiTurk** is successfully installed, you will have a new command line too
 
 To install the package there are two options currently.  First, the current stable release of **psiTurk** is hosted on the python package index [pypi](https://pypi.python.org/pypi).  As a result it can easily be installed as a standard python package using the python package manager tool `pip`.  Alternatively you can install directly from the development or master (i.e., stable) branch on [github](https://github.com/NYUCCL/psiTurk).  The following instructions describe the general process.  In addition, system specific notes are provided below.
 
-### Requirements
+### <a name="reqs"/> Requirements
 
 Installation of **psiTurk** requires:
 
@@ -13,7 +13,7 @@ Installation of **psiTurk** requires:
 3. **A command line tool (e.g., Terminal)**
 4. **A web browser.** A WebKit compatible browser such as FireFox, Safari, or Chrome are recommended.
 
-### Install stable version via pypi
+### <a name="pypiinstall"/> Install stable version via pypi
 
 The easiest way to install PsiTurk is via `pip`. If you don't already have `pip`, you
 can install it by typing the following in a terminal:
@@ -30,7 +30,7 @@ If this doesn't work, try
 
     sudo pip install psiturk
 
-### Install directly from github
+### <a name="gitinstall"/> Install directly from github
 
 You can also install the latest version directly from github using `pip`.  To install the latest stable branch follow the instructions above to install `pip` and:
 
@@ -42,17 +42,17 @@ or
 
 for the bleeding-edge development version.
 
-## Mac
+## <a name="mac"/> Mac
 
 Mac users will need to install a C compiler via XCode; to do so, install XCode from the App store. Once you have downloaded it, install the command line tools from the preferences as instructed
-(here)[http://stackoverflow.com/a/9353468/62179].
+[here](http://stackoverflow.com/a/9353468/62179).
 
-## Linux
+## <a name="linux"/> Linux
 
-## Windows
+## <a name="windows"/> Windows
 
 **psiTurk** is currently not supported on Windows.  This is due to a technical limitation in the ability to run server processes on Windows.  We currently recommend that Windows users try a cloud-based install such as [openshift](https://www.openshift.com).
 
-## Cloud-based install 
+## <a name="cloud"/> Cloud-based install 
 
-If your local computer does not support **psiTurk** is it still possible to use the package by using a free hosting solution such as [openshift](https://www.openshift.com/). We currently have an experimental version [here](https://github.com/jbmartin/psiturk-on-openshift).
+If your local computer does not support **psiTurk** is it still possible to use the package by using a free hosting solution such as [openshift](https://www.openshift.com/).
