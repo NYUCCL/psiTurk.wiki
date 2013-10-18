@@ -4,7 +4,6 @@
 
 `taskdata` has the following fields with these default values:
 
-```javascript
 - condition: 0
 - counterbalance: 0
 - assignmentId: 0
@@ -15,4 +14,3 @@
 - questiondata: {}
 - eventdata: []
 - useragent: ""
-```
