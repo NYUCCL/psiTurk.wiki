@@ -15,7 +15,11 @@ can install it by typing the following in a terminal:
 
 Once `pip` is installed, type into a terminal:
 
-    pip install psiturk # If this doesn't work, try sudo pip install psiturk
+    pip install psiturk
+
+If this doesn't work, try 
+
+    sudo pip install psiturk
 
 ### Install directly from github
 
