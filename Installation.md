@@ -4,7 +4,8 @@ When **psiTurk** is successfully installed, you will have a new command line too
 
 To install the package there are two options currently.  First, the current stable release of **psiTurk** is hosted on the python package index [pypi](https://pypi.python.org/pypi).  As a result it can easily be installed as a standard python package using the python package manager tool `pip`.  Alternatively you can install directly from the development or master (i.e., stable) branch on [github](https://github.com/NYUCCL/psiTurk).  The following instructions describe the general process.  In addition, system specific notes are provided below.
 
-### <a name="reqs"/></a> Requirements
+<a name="reqs"/>
+##  Requirements
 
 Installation of **psiTurk** requires:
 
@@ -12,6 +13,9 @@ Installation of **psiTurk** requires:
 2. **The `pip` package manager**.  
 3. **A command line tool (e.g., Terminal)**
 4. **A web browser.** A WebKit compatible browser such as FireFox, Safari, or Chrome are recommended.
+
+
+## Installation steps
 
 ### <a name="pypiinstall"/> Install stable version via pypi
 
@@ -42,17 +46,23 @@ or
 
 for the bleeding-edge development version.
 
-## <a name="mac"/> Mac
+## System-specific notes
+
+<a name="mac"/>
+###  Mac
 
 Mac users will need to install a C compiler via XCode; to do so, install XCode from the App store. Once you have downloaded it, install the command line tools from the preferences as instructed
 [here](http://stackoverflow.com/a/9353468/62179).
 
-## <a name="linux"/> Linux
+<a name="linux"/>
+###  Linux
 
-## <a name="windows"/> Windows
+<a name="windows"/>
+###  Windows
 
 **psiTurk** is currently not supported on Windows.  This is due to a technical limitation in the ability to run server processes on Windows.  We currently recommend that Windows users try a cloud-based install such as [openshift](https://www.openshift.com).
 
-## <a name="cloud"/> Cloud-based install 
+<a name="cloud"/>
+###  Cloud-based install 
 
 If your local computer does not support **psiTurk** is it still possible to use the package by using a free hosting solution such as [openshift](https://www.openshift.com/).
