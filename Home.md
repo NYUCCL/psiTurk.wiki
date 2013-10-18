@@ -10,7 +10,7 @@ User's Guide
   - [[What is psiTurk and why is this better than just using AMT?]]
   - [[Do I have to learn to code?]]
   - [[What common issues arise?]]
-- [[Installation]]
+- [[Getting psiTurk installed]]
    - [Linux](wiki/Installation#linux)
 - [[Quickstart]]
 - [[Step-by-step tutorials]]
