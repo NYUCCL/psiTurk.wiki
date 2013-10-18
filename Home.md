@@ -10,10 +10,7 @@ User's Guide
   - [[What is psiTurk and why is this better than just using AMT?]]
   - [[Do I have to learn to code?]]
   - [[What common issues arise?]]
-- [[Installation]] (Todd)
-  - [[Mac]]
-  - [[Linux]]
-  - [[Cloud-based]]
+- [[Installation]]
 - [[Quickstart]]
 - [[Step-by-step tutorials]]
   - [[Up and running with the Stroop task]] (Todd)
