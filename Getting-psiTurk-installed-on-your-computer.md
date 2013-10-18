@@ -52,7 +52,9 @@ or
 
     sudo pip install git+git://github.com/NYUCCL/psiTurk.git@dev
 
-for the bleeding-edge development version.
+for the bleeding-edge development version.  If the install was successful you will have a new command `psiturk` available on your command line.  You can check the location of this command by typing 
+ 
+    which psiturk
 
 <a name="systemnotes" />
 ## System-specific notes
