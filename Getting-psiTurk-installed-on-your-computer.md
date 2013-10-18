@@ -70,7 +70,7 @@ Apple users will need to install a C compiler via XCode; to do so, install XCode
 
 **psiTurk** is relatively painless to install on most Linux systems since all four of the requirements listed above come installed by default in most distributions.  If you have specific issues please update the documentation!
 
-<a name="windows"/>
+<a name="windows" />
 ###  Windows
 
 **psiTurk** is currently not supported on Windows.  This is due to a technical limitation in the ability to run server processes on Windows.  We currently recommend that Windows users try a cloud-based install such as [openshift](https://www.openshift.com).
