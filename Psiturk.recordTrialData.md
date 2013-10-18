@@ -1,6 +1,6 @@
 `recordTrialData(array)`
 
-`recordTrialData` will add a single line of data (an array with any number of entries and any type) to the psiturk object. Using this will *not* save this data to the server, for that you must still call `psiturk.saveData()`.
+Add a single line of data (an array with any number of entries and any type) to the psiturk object. Using this will *not* save this data to the server, for that you must still call `psiturk.saveData()`.
 
 Example:
 
