@@ -10,13 +10,13 @@ User's Guide
   - [[Do I have to learn to code?]]
   - [[What common issues arise?]]
 - [[Getting psiTurk installed on your computer]]
-   - [Requirements](wiki/Getting-psiTurk-installed-on-your-computer#reqs)
-   - [Install steps](wiki/Getting-psiTurk-installed-on-your-computer#installsteps)
-   - [System-specific notes](wiki/Getting-psiTurk-installed-on-your-computer#systemnotes)
-      - [Mac](wiki/Getting-psiTurk-installed-on-your-computer#macosx)
+   - [Requirements](wiki/Getting-psiTurk-installed-on-your-computer#requirements)
+   - [Install steps](wiki/Getting-psiTurk-installed-on-your-computer#installation-steps)
+   - [System-specific notes](wiki/Getting-psiTurk-installed-on-your-computer#system-specific-notes)
+      - [Mac](wiki/Getting-psiTurk-installed-on-your-computer#mac-os-x)
       - [Linux](wiki/Getting-psiTurk-installed-on-your-computer#linux)
       - [Windows](wiki/Getting-psiTurk-installed-on-your-computer#windows)
-      - [Cloud](wiki/Getting-psiTurk-installed-on-your-computer#cloud)
+      - [Cloud (Experimental)](wiki/Getting-psiTurk-installed-on-your-computer#wiki-cloud)
 - [[Quickstart]]
 - [[Step-by-step tutorials]]
   - [[Up and running with the Stroop task]] (Todd)
