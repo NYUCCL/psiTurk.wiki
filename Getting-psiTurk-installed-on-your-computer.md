@@ -59,7 +59,7 @@ for the bleeding-edge development version.  If the install was successful you wi
 <a name="systemnotes" />
 ## System-specific notes
 
-<a name="mac"/>
+<a name="mac" />
 ###  Mac OS X
 
 Apple users will need to install a C compiler via XCode; to do so, install XCode from the App store. Once you have downloaded it, install the command line tools from the preferences menu as instructed
@@ -75,7 +75,7 @@ Apple users will need to install a C compiler via XCode; to do so, install XCode
 
 **psiTurk** is currently not supported on Windows.  This is due to a technical limitation in the ability to run server processes on Windows.  We currently recommend that Windows users try a cloud-based install such as [openshift](https://www.openshift.com).
 
-<a name="cloud"/>
+<a name="cloud" />
 ###  Cloud-based install (experimental)
 
 If your local computer does not support **psiTurk** is it still possible to use the package by using a free hosting solution such as [openshift](https://www.openshift.com/). Begin by creating an account at http://openshift.redhat.com/ and download the command line tools at https://www.openshift.com/developers/rhc-client-tools-install
