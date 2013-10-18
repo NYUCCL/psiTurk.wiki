@@ -68,6 +68,8 @@ Apple users will need to install a C compiler via XCode; to do so, install XCode
 <a name="linux"/>
 ###  Linux
 
+**psiTurk** is relatively painless to install on most Linux systems since all four of the requirements listed above come installed by default in most distributions.  If you have specific issues please update the documentation!
+
 <a name="windows"/>
 ###  Windows
 
@@ -76,4 +78,4 @@ Apple users will need to install a C compiler via XCode; to do so, install XCode
 <a name="cloud"/>
 ###  Cloud-based install 
 
-If your local computer does not support **psiTurk** is it still possible to use the package by using a free hosting solution such as [openshift](https://www.openshift.com/).
+If your local computer does not support **psiTurk** is it still possible to use the package by using a free hosting solution such as [openshift](https://www.openshift.com/).  Instructions for this are forthcoming.
