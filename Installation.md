@@ -23,14 +23,23 @@ If this doesn't work, try
 
 ### Install directly from github
 
+You can also install the latest version directly from github using `pip`.  To install the latest stable branch follow the instructions above to install `pip` and:
+
+    sudo pip install git+git://github.com/NYUCCL/psiTurk.git@master
+
+or 
+
+    sudo pip install git+git://github.com/NYUCCL/psiTurk.git@dev
+
+for the bleeding-edge development version.
+
 ## Mac
 
-Mac users will need to install a C compiler via
-XCode; to do so, install XCode from the App store. Once you have downloaded it,
-install the command line tools from the preferences as instructed
+Mac users will need to install a C compiler via XCode; to do so, install XCode from the App store. Once you have downloaded it, install the command line tools from the preferences as instructed
 [here](http://stackoverflow.com/a/9353468/62179).
 
 ## Linux
+
 ## Windows
 
 **psiTurk** is currently not supported on Windows.  This is due to a technical limitation in the ability to run server processes on Windows.  We currently recommend that Windows users try a cloud-based install such as (openshift)[https://www.openshift.com]
