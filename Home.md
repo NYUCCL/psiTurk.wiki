@@ -6,8 +6,8 @@ User's Guide
 - [[Foreword]]
 
   * [What is Mechanical Turk?](wiki/Foreword#what-is-mechanical-turk)
-  * [What is psiTurk?](wiki/Foreword#What-is-psiTurk?)
-  * [Do I have to learn to code?](wiki/Foreword#Do-I-have-to-learn-to-code?)
+  * [What is psiTurk?](wiki/Foreword#what-is-psiturk)
+  * [Do I have to learn to code?](wiki/Foreword#do-i-have-to-learn-to-code)
   - [[What common issues arise?]]
 - [[Getting psiTurk installed on your computer]]
    - [Requirements](wiki/Getting-psiTurk-installed-on-your-computer#requirements)
