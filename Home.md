@@ -46,15 +46,14 @@ API Reference (Doug)
    * [Creating the PsiTurk object](wiki/Javascript-api#creatingpsiturk)
    * [psiturk.taskdata](wiki/Javascript-api#taskdata)
    * [psiturk.preloadPages](wiki/Javascript-api#preloadpages)
-   * [[psiturk.getPage]]
-   * [[psiturk.showPage]]
-   * [[psiturk.preloadImages]]
-   * [[psiturk.recordTrialData]]
-   * [[psiturk.recordUnstructuredData]]
-   * [[psiturk.saveData]]
-   * [[psiturk.finishInstructions]]
-   * [[psiturk.teardownTask]]
-   * Others?
+   * [psiturk.getPage](wiki/Javascript-api#getpage)
+   * [psiturk.showPage](wiki/Javascript-api#showpage)
+   * [psiturk.preloadImages](wiki/Javascript-api#preloadimages)
+   * [psiturk.recordTrialData](wiki/Javascript-api#recordtrialdata)
+   * [psiturk.recordUnstructuredData](wiki/Javascript-api#recordunstructureddata)
+   * [psiturk.saveData](wiki/Javascript-api#savedata)
+   * [psiturk.finishInstructions](wiki/Javascript-api#finishinstructions)
+   * [psiturk.teardownTask](wiki/Javascript-api#teardowntask)
 - Routes
    * [[/inexp]]
    * etc...
