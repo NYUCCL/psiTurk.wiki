@@ -59,7 +59,7 @@ for the bleeding-edge development version.  If the install was successful you wi
 <a name="systemnotes" />
 ## System-specific notes
 
-<a name="mac" />
+<a name="macosx" />
 ###  Mac OS X
 
 Apple users will need to install a C compiler via XCode; to do so, install XCode from the App store. Once you have downloaded it, install the command line tools from the preferences menu as instructed
