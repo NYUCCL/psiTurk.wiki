@@ -1,6 +1,6 @@
-### Creating the PsiTurk object
+### Creating the psiTurk object
 
-A `PsiTurk` object must be created at the beginning of your experiment in order to use the javascript library.
+A **psiTurk** object must be created at the beginning of your experiment in order to use the Javascript library.
 
 ```javascript
 // Create the psiturk object
@@ -30,7 +30,7 @@ questiondata: {}
 eventdata: []
 ```
 
-These variables are either set during initialization or using the methods of the PsiTurk object. However, since `taskdata` is a Backbone model, you can always access their values directly using the Backbone `set` and `get` methods, which may be useful for debugging. For example:
+These variables are either set during initialization or using the methods of the **psiTurk** object. However, since `taskdata` is a Backbone model, you can always access their values directly using the Backbone `set` and `get` methods, which may be useful for debugging. For example:
 
 ```javascript
 psiturk.taskdata.set('condition', 2)
@@ -39,7 +39,7 @@ psiturk.taskdata.get('condition')
 
 ### `psiturk.preloadPages(pagelist)`
 
-For each path in `pagelist`, this will request the html and store in the psiturk object. A given page can then be loaded later using `psiturk.getPage(pagename)`.
+For each path in `pagelist`, this will request the html and store in the **psiTurk** object. A given page can then be loaded later using `psiturk.getPage(pagename)`.
 
 Example:
 ```javascript
