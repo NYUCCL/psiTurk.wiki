@@ -22,6 +22,14 @@ User's Guide
   - [[Up and running with the Stroop task]] (Todd)
   - [[Decomposing the Stroop task]]
 - [[Anatomy of a project]]
+    - [[config.txt]]
+    - [[participants.db]]
+    - [[server.log]]
+    - [[exp.html]]
+    - [[task.css]]
+    - [[psiturk.js]]
+    - [[task.js]]
+    - [[utils.js]]
 - [[Recording and saving data]] (Doug)
 - [[Crediting participants]] (Jay)
   - [[Via dashboard]]
