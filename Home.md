@@ -11,7 +11,7 @@ User's Guide
   - [[Do I have to learn to code?]]
   - [[What common issues arise?]]
 - [[Getting psiTurk installed]]
-   - [Linux](wiki/Installation#linux)
+   - [Linux](wiki/Getting psiTurk installed#linux)
 - [[Quickstart]]
 - [[Step-by-step tutorials]]
   - [[Up and running with the Stroop task]] (Todd)
