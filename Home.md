@@ -39,7 +39,7 @@ User's Guide
   - [[Backbone]]
 - [[FAQ]]
 
-API Reference (Doug)
+API Reference
 ====================
 
 - [[Javascript API]]
