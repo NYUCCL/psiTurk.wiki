@@ -58,9 +58,9 @@ for the bleeding-edge development version.
 ## System-specific notes
 
 <a name="mac"/>
-###  Mac
+###  Mac OS X
 
-Mac users will need to install a C compiler via XCode; to do so, install XCode from the App store. Once you have downloaded it, install the command line tools from the preferences as instructed
+Apple users will need to install a C compiler via XCode; to do so, install XCode from the App store. Once you have downloaded it, install the command line tools from the preferences as instructed
 [here](http://stackoverflow.com/a/9353468/62179).
 
 <a name="linux"/>
