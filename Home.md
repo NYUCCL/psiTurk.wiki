@@ -43,6 +43,8 @@ API Reference (Doug)
    * [[psiturk.taskdata]]
      - .get()
    * [[psiturk.preloadPages]]
+   * [[psiturk.getPage]]
+   * [[psiturk.showPage]]
    * [[psiturk.preloadImages]]
    * [[psiturk.recordTrialData]]
    * [[psiturk.recordUnstructuredData]]
