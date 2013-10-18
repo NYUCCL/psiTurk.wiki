@@ -39,11 +39,15 @@ User's Guide
 API Reference (Doug)
 ====================
 
-* [[psiturk.taskdata]]
-  - .get()
-* [[psiturk.recordTrialData]]
-* [[psiturk.recordUnstructuredData]]
-* [[psiturk.saveData]]
-* [[psiturk.finishInstructions]]
-* [[psiturk.teardown]]
-* Others?
+- Javascript API
+   * [[psiturk.taskdata]]
+     - .get()
+   * [[psiturk.recordTrialData]]
+   * [[psiturk.recordUnstructuredData]]
+   * [[psiturk.saveData]]
+   * [[psiturk.finishInstructions]]
+   * [[psiturk.teardown]]
+   * Others?
+- Routes
+   * [[/inexp]]
+   * etc...
