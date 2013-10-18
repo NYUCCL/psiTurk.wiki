@@ -5,9 +5,8 @@ User's Guide
 
 - [[Foreword]] (Anna)
   - [[What is Mechanical Turk?]]
-  - [[What are workers, requesters, HITS, etc.?]]
   - [[What kinds of people do I have access to?]]
-  - [[What is psiTurk and why is this better than just using AMT?]]
+  - [[What is psiTurk?]]
   - [[Do I have to learn to code?]]
   - [[What common issues arise?]]
 - [[Getting psiTurk installed on your computer]]
