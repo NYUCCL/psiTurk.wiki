@@ -5,7 +5,7 @@ User's Guide
 
 - [[Foreword]]
 
-  * [What is Mechanical Turk?](wiki/Foreword#What-is-Mechanical-Turk?)
+  * [What is Mechanical Turk?](wiki/Foreword#what-is-mechanical-turk)
   * [What is psiTurk?](wiki/Foreword#What-is-psiTurk?)
   * [Do I have to learn to code?](wiki/Foreword#Do-I-have-to-learn-to-code?)
   - [[What common issues arise?]]
