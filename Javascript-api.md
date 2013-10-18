@@ -39,7 +39,7 @@ psiturk.taskdata.set('condition', 2)
 psiturk.taskdata.get('condition')
 ```
 
-<a name="psiturkpreloadpages"/>
+<a name="preloadpages"/>
 ### `psiturk.preloadPages(pagelist)`
 
 For each path in `pagelist`, this will request the html and store in the psiturk object. A given page can then be loaded later using `psiturk.getPage(pagename)`.
