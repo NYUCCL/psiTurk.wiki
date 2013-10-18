@@ -10,8 +10,14 @@ User's Guide
   - [[What is psiTurk and why is this better than just using AMT?]]
   - [[Do I have to learn to code?]]
   - [[What common issues arise?]]
-- [[Getting psiTurk installed]]
-   - [Linux](wiki/Getting-psiTurk-installed#linux)
+- [[Getting psiTurk installed on your computer]]
+   - [Requirements](wiki/Getting-psiTurk-installed-on-your-computer#reqs)
+   - [Install steps](wiki/Getting-psiTurk-installed-on-your-computer#installsteps)
+   - [System-specific notes](wiki/Getting-psiTurk-installed-on-your-computer#systemnotes)
+      - [Mac](wiki/Getting-psiTurk-installed-on-your-computer#mac)
+      - [Linux](wiki/Getting-psiTurk-installed-on-your-computer#linux)
+      - [Windows](wiki/Getting-psiTurk-installed-on-your-computer#windows)
+      - [Cloud](wiki/Getting-psiTurk-installed-on-your-computer#cloud)
 - [[Quickstart]]
 - [[Step-by-step tutorials]]
   - [[Up and running with the Stroop task]] (Todd)
