@@ -1,6 +1,12 @@
-
 ### Recording trial data
 
+The first dataset that will be produced by your experiment will be a simple log file, which you add to a single line at a time. In order to add a line of data to the log, use `psiturk.recordTrialData`:
+
+```javascript
+psiturk.recordTrialData(['this', 'is', 1, 'line'])
+```
+
+The list of values that you supply to `recordTrialData` will then be appended to the log.
 
 
 ### Recording unstructured data
