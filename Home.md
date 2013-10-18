@@ -40,7 +40,6 @@ API Reference (Doug)
 - Javascript API
    * [[Creating the PsiTurk object]]
    * [[psiturk.taskdata]]
-     - .get()
    * [[psiturk.preloadPages]]
    * [[psiturk.getPage]]
    * [[psiturk.showPage]]
