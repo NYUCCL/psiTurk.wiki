@@ -4,6 +4,8 @@ User's Guide
 ============
 
 - [[Foreword]]
+
+  * [What is Mechanical Turk?](wiki/Foreword#What-is-Mechanical-Turk?)
   - [[What kinds of people do I have access to?]]
   - [[What is psiTurk?]]
   - [[Do I have to learn to code?]]
