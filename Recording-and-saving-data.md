@@ -1,4 +1,15 @@
-Using the Stroop task, cover using
-  - psiturk.recordTrialData
-  - psiturk.recordUnstructuredData
-  - psiturk.saveData
+
+
+### Recording trial data
+
+
+
+### Recording unstructured data
+
+
+
+### Saving the data
+
+
+
+### Event data
