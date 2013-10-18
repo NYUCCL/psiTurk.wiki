@@ -4,13 +4,15 @@
 
 `taskdata` has the following fields with these default values:
 
-- condition: 0
-- counterbalance: 0
-- assignmentId: 0
-- workerId: 0
-- hitId: 0,
-- currenttrial: 0
-- data: ""
-- questiondata: {}
-- eventdata: []
+```javascript
+condition: 0
+counterbalance: 0
+assignmentId: 0
+workerId: 0
+hitId: 0,
+currenttrial: 0
+data: ""
+questiondata: {}
+eventdata: []
+```
 - useragent: ""
