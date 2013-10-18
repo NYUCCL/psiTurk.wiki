@@ -1,6 +1,6 @@
-Amazon Mechanical Turk (AMT) is an online platform that lets you post a wide variety of tasks to a large pool of participants. 
+Amazon Mechanical Turk (AMT) is an online platform that lets you post a wide variety of tasks to a large pool of participants. Instead of spending weeks to run experiments in the lab, it lets you collect data of a large number of people within a couple of hours.
 
-Some key terminology AMT uses:
+Some key terminology for understanding the AMT model:
 
 * **HIT (Human Intelligence Task)**:
    * A unit of work (e.g. a psychology experiment)
