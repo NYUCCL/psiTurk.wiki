@@ -42,6 +42,7 @@ API Reference (Doug)
 - Javascript API
    * [[psiturk.taskdata]]
      - .get()
+   * [[psiturk.preloadPages]]
    * [[psiturk.preloadImages]]
    * [[psiturk.recordTrialData]]
    * [[psiturk.recordUnstructuredData]]
