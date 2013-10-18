@@ -4,8 +4,12 @@ For each path in `pagelist`, this will request the html and store in the psiturk
 
 Example:
 ```javascript
+// Preload a set of HTML files
 psiturk.preLoadPages(['instructions.html', 'block1.html', 'block2.html'])
+
 ...
+
+// Set the content of the body tag to one of the pages
 $('body').html(psiturk.getPage('block1.html'))
 
 ```
