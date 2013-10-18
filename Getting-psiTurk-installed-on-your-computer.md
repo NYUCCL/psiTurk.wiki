@@ -1,6 +1,6 @@
 **psiTurk** is a primarily python-based project that can be installed on any computer which supports python (<= 2.7).  However, currently **psiTurk** is _not_ supported on Windows ([see below](#windows)).  It works on most unix variants including Mac OS X, BSD, and Linux.  
 
-When **psiTurk** is successfully installed, you will have a new command line tool available called `psiturk`.  The `psiturk` command provides a number of functions including launching the dashboard.
+When **psiTurk** is successfully installed, you will have a new command line tool available called `psiturk`.  The `psiturk` command provides a number of functions including launching the [[Dashboard]].
 
 To install the package there are two options currently.  First, the current stable release of **psiTurk** is hosted on the python package index [pypi](https://pypi.python.org/pypi).  As a result it can easily be installed as a standard python package using the python package manager tool `pip`.  Alternatively you can install directly from the development or master (i.e., stable) branch on [github](https://github.com/NYUCCL/psiTurk).  The following instructions describe the general process.  In addition, system specific notes are provided below.
 
