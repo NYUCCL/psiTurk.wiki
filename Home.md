@@ -11,7 +11,7 @@ User's Guide
   - [[Do I have to learn to code?]]
   - [[What common issues arise?]]
 - [[Installation]]
-   - [Linux](Installation#linux)
+   - [Linux](wiki/Installation#linux)
 - [[Quickstart]]
 - [[Step-by-step tutorials]]
   - [[Up and running with the Stroop task]] (Todd)
