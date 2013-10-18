@@ -11,6 +11,7 @@ User's Guide
   - [[Do I have to learn to code?]]
   - [[What common issues arise?]]
 - [[Installation]]
+   - [[Installation#Requirements]]
 - [[Quickstart]]
 - [[Step-by-step tutorials]]
   - [[Up and running with the Stroop task]] (Todd)
