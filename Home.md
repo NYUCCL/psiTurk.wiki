@@ -3,7 +3,7 @@ Welcome to psiTurk's documentation. To start, you'll first need to install psiTu
 User's Guide
 ============
 
-- [[Forward]] (Anna)
+- [[Foreword]] (Anna)
   - [[What is Mechanical Turk?]]
   - [[What are workers, requesters, HITS, etc.?]]
   - [[What kinds of people do I have access to?]]
