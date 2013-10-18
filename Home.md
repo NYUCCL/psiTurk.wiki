@@ -13,7 +13,7 @@ User's Guide
    - [Requirements](wiki/Getting-psiTurk-installed-on-your-computer#reqs)
    - [Install steps](wiki/Getting-psiTurk-installed-on-your-computer#installsteps)
    - [System-specific notes](wiki/Getting-psiTurk-installed-on-your-computer#systemnotes)
-      - [Mac](wiki/Getting-psiTurk-installed-on-your-computer#mac)
+      - [Mac](wiki/Getting-psiTurk-installed-on-your-computer#macosx)
       - [Linux](wiki/Getting-psiTurk-installed-on-your-computer#linux)
       - [Windows](wiki/Getting-psiTurk-installed-on-your-computer#windows)
       - [Cloud](wiki/Getting-psiTurk-installed-on-your-computer#cloud)
