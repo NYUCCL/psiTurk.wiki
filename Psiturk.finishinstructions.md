@@ -6,8 +6,8 @@ psiturk.finishInstructions
 
 Example
 
-   psiturk = new PsiTurk()
+  psiturk = new PsiTurk()
 
-   ...
+  ...
 
-   psiturk.finishInstructions()
+  psiturk.finishInstructions()
