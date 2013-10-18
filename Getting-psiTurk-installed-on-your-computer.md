@@ -2,7 +2,6 @@
 
 When **psiTurk** is successfully installed, you will simply have a new command line tool available called `psiturk`.  The `psiturk` command provides a number of functions to you including launching the [[Dashboard]] and [[Server]].
 
-<a name="reqs" />
 ##  Requirements
 
 Installation of **psiTurk** requires:
@@ -12,13 +11,10 @@ Installation of **psiTurk** requires:
 3. **Access to a command line tool.** (e.g., Terminal.app on Mac OS X)
 4. **A web browser.** A WebKit compatible browser such as FireFox, Safari, or Chrome are recommended.
 
-
-<a name="installsteps" />
 ## Installation steps
 
 To install the package there are two options currently.  First, the current stable release of **psiTurk** is hosted on the python package index [pypi](https://pypi.python.org/pypi).  As a result, it can easily be installed as a standard python package using the python package manager tool `pip`.  Alternatively, you can install directly from the development or master (i.e., stable) branch on [github](https://github.com/NYUCCL/psiTurk).  The following instructions describe the general process.  In addition, system specific notes are provided below.
 
-<a name="pypiinstall" />
 ### Install stable version via pypi
 
 The easiest way to install PsiTurk is via `pip`. If you don't already have `pip`, you
@@ -41,7 +37,6 @@ If the install was successful you will have a new command `psiturk` available on
     which psiturk
 
 
-<a name="gitinstall" />
 ###  Install directly from github
 
 You can also install the latest version directly from github using `pip`.  To install the latest stable branch follow the instructions above to install `pip` and:
@@ -56,21 +51,17 @@ for the bleeding-edge development version.  If the install was successful you wi
  
     which psiturk
 
-<a name="systemnotes" />
 ## System-specific notes
 
-<a name="macosx" />
 ###  Mac OS X
 
 Apple users will need to install a C compiler via XCode; to do so, install XCode from the App store. Once you have downloaded it, install the command line tools from the preferences menu as instructed
 [here](http://stackoverflow.com/a/9353468/62179).  For earlier versions of Mac OS X (e.g., Snow Leopard) you may need to install XCode using the installation disc that came with your computer.  The command line tools are an option during the installation process for these systems.
 
-<a name="linux" />
 ###  Linux
 
 **psiTurk** is relatively painless to install on most Linux systems since all four of the requirements listed above come installed by default in most distributions.  If you have specific issues please update the documentation!
 
-<a name="windows" />
 ###  Windows
 
 **psiTurk** is currently not supported on Windows.  This is due to a technical limitation in the ability to run server processes on Windows.  We currently recommend that Windows users try a cloud-based install such as [openshift](https://www.openshift.com).
