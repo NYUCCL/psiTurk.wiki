@@ -76,6 +76,35 @@ Apple users will need to install a C compiler via XCode; to do so, install XCode
 **psiTurk** is currently not supported on Windows.  This is due to a technical limitation in the ability to run server processes on Windows.  We currently recommend that Windows users try a cloud-based install such as [openshift](https://www.openshift.com).
 
 <a name="cloud"/>
-###  Cloud-based install 
+###  Cloud-based install (experimental)
 
-If your local computer does not support **psiTurk** is it still possible to use the package by using a free hosting solution such as [openshift](https://www.openshift.com/).  Instructions for this are forthcoming.
+If your local computer does not support **psiTurk** is it still possible to use the package by using a free hosting solution such as [openshift](https://www.openshift.com/). Begin by creating an account at http://openshift.redhat.com/ and download the command line tools at https://www.openshift.com/developers/rhc-client-tools-install
+
+Create a python-2.7 application and add a PostgreSQL cartridge to the app
+
+    rhc app create psiturk python-2.7 postgresql-8.4 --from-code git://github.com/jbmartin/psiturk-on-openshift.git
+
+or you can do this to watch the build
+
+    rhc app create -a psiturk -t python-2.7
+    rhc cartridge add -a psiturk20 postgresql-8.4
+
+Add this upstream psiturk repo
+
+    cd psiturk
+    git remote add upstream -m master https://github.com/jbmartin/psiturk-on-openshift.git
+    git pull -s recursive -X theirs upstream master
+
+Then push the repo upstream
+
+    git push
+
+That's it, you can now checkout your application at
+
+    http://psiturk-$YOURNAMESPACE.rhcloud.com
+
+To access the your openshift hosted database run
+
+    rhc port forward -a psiturk
+
+Connect to the database using your favorite SQL app, the PostgreSQL Local specs, and your credentials.
