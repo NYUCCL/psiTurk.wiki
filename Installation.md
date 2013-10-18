@@ -55,4 +55,4 @@ Mac users will need to install a C compiler via XCode; to do so, install XCode f
 
 ## Cloud-based install 
 
-If your local computer does not support **psiTurk** is it still possible to use the package by using a free hosting solution such as [openshift](https://www.openshift.com/).
+If your local computer does not support **psiTurk** is it still possible to use the package by using a free hosting solution such as [openshift](https://www.openshift.com/). We currently have an experimental version [here](https://github.com/jbmartin/psiturk-on-openshift).
