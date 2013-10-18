@@ -49,7 +49,7 @@ API Reference (Doug)
    * [[psiturk.recordBonus]]
    * [[psiturk.saveData]]
    * [[psiturk.finishInstructions]]
-   * [[psiturk.teardown]]
+   * [[psiturk.teardownTask]]
    * Others?
 - Routes
    * [[/inexp]]
