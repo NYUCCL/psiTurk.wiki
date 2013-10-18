@@ -10,9 +10,16 @@ counterbalance: 0
 assignmentId: 0
 workerId: 0
 hitId: 0,
+useragent: ""
 currenttrial: 0
 data: ""
 questiondata: {}
 eventdata: []
-useragent: ""
+```
+
+These variables are either set during initialization or using the methods of the PsiTurk object. However, since `taskdata` is a Backbone model, you can always access their values directly using the Backbone `set` and `get` methods, which may be useful for debugging. For example:
+
+```javascript
+psiturk.taskdata.set('condition', 2)
+psiturk.taskdata.get('condition')
 ```
