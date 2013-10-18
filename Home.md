@@ -45,7 +45,7 @@ API Reference
 ====================
 
 - [[Javascript API]]
-   * [Creating the PsiTurk object](wiki/Javascript-api#creating-the-psiturk-object)
+   * [Creating the psiTurk object](wiki/Javascript-api#creating-the-psiturk-object)
    * [psiturk.taskdata](wiki/Javascript-api#psiturktaskdata)
    * [psiturk.preloadPages](wiki/Javascript-api#psiturkpreloadpagespagelist)
    * [psiturk.getPage](wiki/Javascript-api#psiturkgetpagepagename)
