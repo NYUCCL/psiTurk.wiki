@@ -2,7 +2,7 @@
 
 When **psiTurk** is successfully installed, you will have a new command line tool available called `psiturk`.  The `psiturk` command provides a number of functions including launching the dashboard.
 
-To install the package there are two options currently.  First, the current stable release of **psiTurk** is hosted on the python package index (pypi)[https://pypi.python.org/pypi].  As a result it can easily be installed as a standard python package using `easy_install` or `pip`.  Alternatively you can install directly from the development or master (i.e., stable) branch on (github)[https://github.com/NYUCCL/psiTurk].  The following instructions describe the general process.  In addition, system specific notes are provided below.
+To install the package there are two options currently.  First, the current stable release of **psiTurk** is hosted on the python package index [pypi](https://pypi.python.org/pypi).  As a result it can easily be installed as a standard python package using `easy_install` or `pip`.  Alternatively you can install directly from the development or master (i.e., stable) branch on [github](https://github.com/NYUCCL/psiTurk).  The following instructions describe the general process.  In addition, system specific notes are provided below.
 
 ### Install stable version via pypi
 
@@ -36,14 +36,14 @@ for the bleeding-edge development version.
 ## Mac
 
 Mac users will need to install a C compiler via XCode; to do so, install XCode from the App store. Once you have downloaded it, install the command line tools from the preferences as instructed
-[here](http://stackoverflow.com/a/9353468/62179).
+(here)[http://stackoverflow.com/a/9353468/62179].
 
 ## Linux
 
 ## Windows
 
-**psiTurk** is currently not supported on Windows.  This is due to a technical limitation in the ability to run server processes on Windows.  We currently recommend that Windows users try a cloud-based install such as (openshift)[https://www.openshift.com]
+**psiTurk** is currently not supported on Windows.  This is due to a technical limitation in the ability to run server processes on Windows.  We currently recommend that Windows users try a cloud-based install such as [openshift](https://www.openshift.com).
 
 ## Cloud-based install 
 
-If your local computer does not support **psiTurk** is it still possible to use the package by using a free hosting solution such as (openshift)[https://www.openshift.com/].
+If your local computer does not support **psiTurk** is it still possible to use the package by using a free hosting solution such as [openshift](https://www.openshift.com/).
