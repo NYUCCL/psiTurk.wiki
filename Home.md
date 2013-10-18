@@ -44,6 +44,7 @@ API Reference (Doug)
      - .get()
    * [[psiturk.recordTrialData]]
    * [[psiturk.recordUnstructuredData]]
+   * [[psiturk.recordBonus]]
    * [[psiturk.saveData]]
    * [[psiturk.finishInstructions]]
    * [[psiturk.teardown]]
