@@ -3,7 +3,7 @@ Welcome to psiTurk's documentation. To start, you'll first need to install psiTu
 User's Guide
 ============
 
-- [[Foreword]] (Anna)
+- [[Foreword]]
   - [[What is Mechanical Turk?]]
   - [[What kinds of people do I have access to?]]
   - [[What is psiTurk?]]
@@ -22,17 +22,11 @@ User's Guide
   - [[Up and running with the Stroop task]] (Todd)
   - [[Decomposing the Stroop task]]
 - [[Anatomy of a project]]
-  - File structure
-  - Roles and relationships
-- [[Configuring psiTurk]] (Jay)
-  * [[Database]]
-  * [[Dashboard]]
-  * [[Config.txt]]
 - [[Recording and saving data]] (Doug)
 - [[Crediting participants]] (Jay)
-  - [[How much should I pay?]]
   - [[Via dashboard]]
   - [[Via AMT site]]
+  - [[How much should I pay?]]
 - [[Basics and/or references on external libraries]]
   - [[JQuery]]
   - [[Underscore]]
