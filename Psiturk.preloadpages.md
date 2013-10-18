@@ -7,8 +7,6 @@ Example:
 // Preload a set of HTML files
 psiturk.preLoadPages(['instructions.html', 'block1.html', 'block2.html'])
 
-...
-
 // Set the content of the body tag to one of the pages
 $('body').html(psiturk.getPage('block1.html'))
 
