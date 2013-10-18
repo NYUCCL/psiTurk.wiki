@@ -1,4 +1,4 @@
-Once *psiTurk* is installed, you'll need to set up your environment. 
+Once *psiTurk* is [installed](Getting-psiTurk-installed-on-your-computer), you'll need to set up your environment. 
   1. Sign up for an AWS account, available [here](http://aws.amazon.com/).
   2. Sign up for a Mechanical Turk requester account, available [here](https://requester.mturk.com/).
   3. In a terminal, install **psiTurk** by typing `sudo pip install psiturk`.
