@@ -1,4 +1,4 @@
-**psiTurk** is a primarily python-based project that can be installed on any computer which supports python.  However, currently **psiTurk** is _not_ supported on windows.  This is due to a technical limitation in the ability to run local server processes on windows.  It works on most unix variants including Mac OS X, BSD, and Linux.
+**psiTurk** is a primarily python-based project that can be installed on any computer which supports python.  However, currently **psiTurk** is _not_ supported on windows.  This is due to a technical limitation in the ability to run local server processes on windows.  It works on most unix variants including Mac OS X, BSD, and Linux.  
 
 When **psiTurk** is successfully installed, you will have a new command line tool available called `psiturk`.  The `psiturk` command provides a number of functions including launching the dashboard.
 
@@ -28,4 +28,7 @@ install the command line tools from the preferences as instructed
 
 ## Linux
 ## Windows
+
+**psiTurk** is currently not supported on Windows.  This is due to a technical limitation in the ability to run server processes on Windows.  We currently recommend that Windows users try a cloud-based install such as (openshift)[https://www.openshift.com]
+
 ## Cloud-based install (e.g., (openshift)[https://www.openshift.com/])
