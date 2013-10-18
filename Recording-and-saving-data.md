@@ -6,11 +6,12 @@ The first dataset that will be produced by your experiment will be a simple log 
 psiturk.recordTrialData(['this', 'is', 1, 'line'])
 ```
 
-The list of values that you supply to `recordTrialData` will then be appended to the log.
+The list of values that you supply to `recordTrialData` will then be appended to the log. It is up to you how to structure those lists; when you are ready to analyze the data, the log will be provided as a CSV file that you will then have to parse as part of your analysis.
 
 
 ### Recording unstructured data
 
+In addition to trial by trial data, there is often a need to record data in the form of (field, value) pairs. 
 
 
 ### Saving the data
