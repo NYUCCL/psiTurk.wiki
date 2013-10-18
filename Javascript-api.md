@@ -1,3 +1,4 @@
+<a name="creating_psiturk"/>
 # Creating the PsiTurk object
 
 A `PsiTurk` object must be created at the beginning of your experiment in order to use the javascript library.
