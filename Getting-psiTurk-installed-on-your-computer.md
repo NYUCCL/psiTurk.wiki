@@ -62,8 +62,8 @@ for the bleeding-edge development version.  If the install was successful you wi
 <a name="mac"/>
 ###  Mac OS X
 
-Apple users will need to install a C compiler via XCode; to do so, install XCode from the App store. Once you have downloaded it, install the command line tools from the preferences as instructed
-[here](http://stackoverflow.com/a/9353468/62179).
+Apple users will need to install a C compiler via XCode; to do so, install XCode from the App store. Once you have downloaded it, install the command line tools from the preferences menu as instructed
+[here](http://stackoverflow.com/a/9353468/62179).  For earlier versions of Mac OS X (e.g., Snow Leopard) you may need to install XCode using the installation disc that came with your computer.  The command line tools are an option during the installation process for these systems.
 
 <a name="linux"/>
 ###  Linux
