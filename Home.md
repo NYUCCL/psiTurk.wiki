@@ -47,7 +47,6 @@ API Reference (Doug)
    * [[psiturk.preloadImages]]
    * [[psiturk.recordTrialData]]
    * [[psiturk.recordUnstructuredData]]
-   * [[psiturk.recordBonus]]
    * [[psiturk.saveData]]
    * [[psiturk.finishInstructions]]
    * [[psiturk.teardownTask]]
