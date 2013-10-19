@@ -44,7 +44,7 @@ User's Guide
 API Reference
 ====================
 
-- [[Javascript API]]
+- [[psiTurk API]]
    * [Creating the psiTurk object](wiki/Javascript-api#creating-the-psiturk-object)
    * [psiturk.taskdata](wiki/Javascript-api#psiturktaskdata)
    * [psiturk.preloadPages](wiki/Javascript-api#psiturkpreloadpagespagelist)
