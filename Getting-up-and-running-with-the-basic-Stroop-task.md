@@ -4,7 +4,7 @@ This guide assumes that you have already successfully [installed **psiTurk**](wi
 
 ### Background
 
-The Stroop effect is the finding that people show interference from reading while naming the font color of words.  The task is used to suggest that reading has become a highly automatized skill.  You can read more about the Stroop task [here](http://en.wikipedia.org/wiki/Stroop_effect).  This guide won't comment much on the psychology of it, rather focusing on the technical aspect of running such an experiment online.
+The Stroop effect is the finding that people show interference from reading while naming the font color of words.  The task is used to suggest that reading has become a highly "automatic" cognitive skill.  You can read more about the Stroop task [here](http://en.wikipedia.org/wiki/Stroop_effect).  This guide won't comment much on the psychology of it, rather focusing on the technical aspect of running such an experiment online.
 
 ### Load the demo code
 
