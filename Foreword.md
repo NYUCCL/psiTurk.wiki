@@ -6,20 +6,23 @@ Back before music was entirely digital people got their music on cassette tapes.
 cassette you needed a player device (e.g., walkman or boombox).  People would trade tapes, 
 make copies of tapes, make mixtapes of their favorite songs.  It was awesome.
 
-**psiTurk** is like a cassette player but for experiments.  You download and install the
-psiTurk application on your computer.  This installs a command line tool `psiturk` which
-acts like a cassette player.  It can (figuratively) run, pause, eject, and configure a given 
-experiment.  To make it useful though it needs something to play.  
-You can download from our [experiment exchange library](http://psiturk.org/ee) an 
-archive which contains all the files specific to a given experiment.  You can think of this 
-experiment archive like a cassette tape from your favorite band.  You basically “play” 
-the experiment using the `psiturk` command.  You can easily switch experiments by 
+**psiTurk** is like a player but instead of playing music, it plays (i.e., runs) experiments.  
+You download and install the psiTurk application to your computer.  This installs a command line 
+tool `psiturk` which serves as a multi-function "player."  It can (figuratively speaking) 
+run, pause, eject, and configure a given experiment.  
+
+To make it useful though **psiTurk** needs something to play.  
+You can download from our [experiment exchange ](http://psiturk.org/ee) library an 
+archive which contains all the files specific to a given experiment.  You basically “play” 
+the downloaded experiment using the `psiturk` command.  You can easily switch experiments by 
 downloading another experiment archive and “playing” it.  Even better, you can make 
 your own experiments by remixing others (borrowing code from projects in the experiment exchange) 
-or building your own from scratch.
+or building your own from scratch.  
 
 The goal of psiturk was to build the “player” so you can spend more of your time on the
 important part of your research… the experiment (i.e., mix tape)!
+
+Oh, and in case you missed it, "playing" someone else's experiment posted to the [experiment exchange](http://psiturk.org/ee) basically means independently replicating it!
 
 
 ### What is Mechanical Turk?
