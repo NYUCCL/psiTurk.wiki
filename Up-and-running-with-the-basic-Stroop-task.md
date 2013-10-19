@@ -1,6 +1,6 @@
 Perhaps the best way to learn about **psiTurk** is to go through all the steps of configuring and running an experiment.  This tutorial will take you through the steps required to run the basic Stroop experiment that ships default with **psiTurk**.  This project can be a great starting place for developing your own experiment.
 
-This guide assumes that you have already successfully [installed **psiTurk](wiki/Getting-psiTurk-installed-on-your-computer).
+This guide assumes that you have already successfully [installed **psiTurk**](wiki/Getting-psiTurk-installed-on-your-computer).
 
 ### Background
 
