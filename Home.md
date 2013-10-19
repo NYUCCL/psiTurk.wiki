@@ -20,7 +20,7 @@ User's Guide
       - [Cloud (Experimental)](wiki/Getting-psiTurk-installed-on-your-computer#wiki-cloud)
 - [[Quickstart]]
 - [[Step-by-step tutorials]]
-  - [[Up and running with the Stroop task]] (Todd)
+  - [[Up and running with the basic Stroop task]]
   - [[Decomposing the Stroop task]]
 - [[Anatomy of a project]]
     - [[config.txt]]
