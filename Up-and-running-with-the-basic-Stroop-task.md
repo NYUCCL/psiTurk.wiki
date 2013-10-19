@@ -36,8 +36,8 @@ drwx------  47 gureckis  staff  1598 Oct 18 22:05 ..
 drwxr-xr-x   7 gureckis  staff   238 Oct 18 22:05 static
 drwxr-xr-x  14 gureckis  staff   476 Oct 18 22:05 templates
 ```
-- Load demo code
-- Launch dashboard
+
+### Launch dashboard
 - Setup
   - Set URL, title, duration, ect.
 - Launch in sandbox (for debugging)
