@@ -1,1 +1,1 @@
-psiturk.js contains **psiTurk's** API. For more info, visit [[psiTurk API]]. 
+psiturk.js is the API for communicating with the **psiTurk** server. For more info, visit [[psiTurk API]]. 
