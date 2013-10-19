@@ -38,6 +38,15 @@ drwxr-xr-x  14 gureckis  staff   476 Oct 18 22:05 templates
 ```
 
 ### Launch dashboard
+
+Next, following the [**psiTurk** philosophy](wiki/Foreword#understanding-the-psiturk-design-philosophy-an-analogy), "play" the experiment by running `psiturk` in the current folder.
+
+```
+$ psiturk
+```
+
+This should launch your default webbrowser and open the [dashboard].
+ 
 - Setup
   - Set URL, title, duration, ect.
 - Launch in sandbox (for debugging)
