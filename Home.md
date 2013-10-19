@@ -21,6 +21,7 @@ User's Guide
 - [[Getting setup with Amazon Mechanical Turk]]
    - [[Obtaining AWS credentials]]
    - [[Creating a AMT Requester account]] 
+   - [[Linking funds]]
 - [[Quickstart]]
 - [[Step-by-step tutorials]]
   - [[Up and running with the basic Stroop task]]
