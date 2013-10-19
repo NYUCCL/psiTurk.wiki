@@ -29,7 +29,7 @@ AMT provides some very basic templates that you can use to design HITs (particul
 
 ### How do I host a **psiTurk** experiment?
 
-**psiTurk** experiments can be hosted on almost anything that has an internet connection and a public port, such as a office computer or laptop. You'll need a static IP, so that your experiment's URL doesn't change. Users without one (e.g., home users) can use a dynamic DNS service to forward a URL to their dynamic IP. Here's a list of [free DDNS providers](http://dnslookup.me/dynamic-dns/). 
+**psiTurk** experiments can be hosted on almost anything that has an internet connection and a public port, such as an office computer or laptop. You'll need a static IP, so that your experiment's URL doesn't change. Users without one (e.g., most home users) can use a dynamic DNS service to forward a URL to their dynamic IP. Here's a list of [free DDNS providers](http://dnslookup.me/dynamic-dns/). 
 
 
 ### Do I have to learn how to code?
