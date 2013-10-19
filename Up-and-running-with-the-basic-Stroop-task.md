@@ -47,7 +47,7 @@ $ psiturk
 
 This should launch your default webbrowser and open the [[dashboard]].  
 
-If this is your first time running this experiment, you will be asked to enter your AWS credentials.
+If this is your first time running this experiment, you will be asked to enter your [AWS credentials](wiki/Obtaining-AWS-Credentials) (i.e., your personal access key and secret access key).
 
 - Setup
   - Set URL, title, duration, ect.
