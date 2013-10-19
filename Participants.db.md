@@ -1,3 +1,3 @@
 Participants.db stores all the data you collect from participants in a SQLite database. To view the data, you can export it to a spreadsheet using the [[Dashboard]], or view it using [SQLite Database Browser] (http://sqlitebrowser.sourceforge.net/) or the [Firefox extension](https://addons.mozilla.org/en-us/firefox/addon/sqlite-manager/). 
 
-Note, if you're using MySQL or PostgreSQL, you'll need to use another app such as (Sequel Pro)[http://www.sequelpro.com/]. 
+Note, if you're using MySQL or PostgreSQL, you'll need to use another app such as [Sequel Pro](http://www.sequelpro.com/). 
