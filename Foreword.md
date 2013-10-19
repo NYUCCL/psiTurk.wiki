@@ -40,4 +40,4 @@ Fortunately there exist many resources and tutorials that can help get started. 
 
 Once you mastered the basics, you can take advantage of the vast number of libraries and tools that can help you to build sharp and sophisticated experiments with the support of a large community of users. For specific questions, visit [stackoverflow.com](http://www.stackoverflow.com). 
 
-To get you started, **psiTurk** provides a fully functioning example experiment (Stroop task) that you can use as a template for your own study. **psiTurk** also includes a library of basic JavaScript functions that you can insert into your code to handle page transitions, load images, and record data.
+To get you started, **psiTurk** provides a fully functioning example experiment ([[Up and running with the stroop task]]) that you can use as a template for your own study. **psiTurk** also includes a library of basic Javascript functions ([[psiTurk API]]) that you can insert into your code to handle page transitions, load images, and record data.
