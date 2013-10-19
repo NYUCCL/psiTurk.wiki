@@ -4,7 +4,7 @@ User's Guide
 ============
 
 - [[Foreword]]
-  - [The psiTurk design philosophy: An analogy](wiki/Forward#Understanding-the-psiTurk-design-philosophy-An analogy)
+  - [The psiTurk design philosophy: An analogy](wiki/Foreward#Understanding-the-psiTurk-design-philosophy-An analogy)
   - [What is Mechanical Turk?](wiki/Foreword#what-is-mechanical-turk)
   - [What is psiTurk?](wiki/Foreword#what-is-psiturk)
   - [How do I host a psiTurk experiment?](wiki/Foreword#how-do-i-host-a-psiturk-experiment)
