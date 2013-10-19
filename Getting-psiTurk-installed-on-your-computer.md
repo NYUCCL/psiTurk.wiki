@@ -1,4 +1,4 @@
-**psiTurk** can be installed on any modern computer which supports Python (<= 2.7).  However, currently **psiTurk** is _not_ supported on Windows ([see below](#windows)).  It works well on most unix variants including Mac OS X, BSD, and Linux.  Installation is usually not difficult.
+**psiTurk** can be installed on any modern computer which supports Python (<= 2.7).  However, currently **psiTurk** is _not_ supported on Windows ([see below](#windows)).  It works well on most unix variants including Mac OS X, BSD, and Linux.  Installation is *usually* not difficult.
 
 When **psiTurk** is successfully installed, you will simply have a new command line tool available called `psiturk`.  The `psiturk` command provides a number of functions to you including launching the [[Dashboard]] and [[Server]].
 
@@ -9,7 +9,7 @@ Installation of **psiTurk** requires:
 1. **A python installation (<= v2.7).** We recommend the [Enthough python distribution](https://www.enthought.com/products/epd/free/) on Mac OS X.
 2. **The `pip` package manager.**  Directions on installing this are given below.
 3. **Access to a command line tool.** (e.g., Terminal.app on Mac OS X)
-4. **A web browser.** A WebKit compatible browser such as FireFox, Safari, or Chrome are recommended.
+4. **A web browser.** A WebKit compatible browser such as FireFox, Safari, or Chrome is recommended.
 
 ## Installation steps
 
@@ -17,7 +17,7 @@ To install the package there are two options currently.  First, the current stab
 
 ### Install stable version via pypi
 
-The easiest way to install PsiTurk is via `pip`. If you don't already have `pip`, you
+The easiest way to install **psiTurk** is via `pip`. If you don't already have `pip`, you
 can install it by typing the following in a terminal:
 
     cd /tmp  # Just to put us in a directory that will be cleaned up periodically
