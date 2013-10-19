@@ -1,5 +1,27 @@
 Read this if you want to find out more about Amazon Mechanical Turk (AMT) and how **psiTurk** can help you run web-based experiments on AMT painlessly and quickly. This section will also tell you what problems **psiTurk** does and does not solve to help you gauge whether it will be useful to you.
 
+### Understanding the **psiTurk** design philosophy: An analogy
+
+Back before music was entirely digital people got their music on cassette tapes.  To play the
+cassette you needed a player device (e.g., walkman or boombox).  People would trade tapes, 
+make copies of tapes, make mixtapes of their favorite songs.  It was awesome.
+
+**psiTurk** is like a cassette player but for experiments.  You download and install the
+psiTurk application on your computer.  This installs a command line tool `psiturk` which
+acts like a cassette player.  It can (figuratively) run, pause, eject, and configure a given 
+experiment.  To make it useful though it needs something to play.  
+You can download from our [experiment exchange library](http://psiturk.org/ee) an 
+archive which contains all the files specific to a given experiment.  You can think of this 
+experiment archive like a cassette tape from your favorite band.  You basically “play” 
+the experiment using the `psiturk` command.  You can easily switch experiments by 
+downloading another experiment archive and “playing” it.  Even better, you can make 
+your own experiments by remixing others (borrowing code from projects in the experiment exchange) 
+or building your own from scratch.
+
+The goal of psiturk was to build the “player” so you can spend more of your time on the
+important part of your research… the experiment (i.e., mix tape)!
+
+
 ### What is Mechanical Turk?
 
 Amazon Mechanical Turk (AMT) is an online platform that lets you post a wide variety of tasks to a large pool of participants. Instead of spending weeks to run experiments in the lab, it lets you collect data of a large number of people within a couple of hours.
@@ -27,26 +49,6 @@ AMT provides some very basic templates that you can use to design HITs (particul
 
 **psiTurk** also includes a web-based "dashboard" that lets you manage most of your AMT activity with a simple browser-based user interface.
 
-### Understanding the **psiTurk** design philosophy: An analogy
-
-Back before music was entirely digital people got their music on cassette tapes.  To play the
-cassette you needed a player device (e.g., walkman or boombox).  People would trade tapes, 
-make copies of tapes, make mixtapes of their favorite songs.  It was awesome.
-
-**psiTurk** is like a cassette player but for experiments.  You download and install the
-psiTurk application on your computer.  This installs a command line tool `psiturk` which
-acts like a cassette player.  It can (figuratively) run, pause, eject, and configure a given 
-experiment.  To make it useful though it needs something to play.  
-You can download from our [experiment exchange library](http://psiturk.org/ee) an 
-archive which contains all the files specific to a given experiment.  You can think of this 
-experiment archive like a cassette tape from your favorite band.  You basically “play” 
-the experiment using the `psiturk` command.  You can easily switch experiments by 
-downloading another experiment archive and “playing” it.  Even better, you can make 
-your own experiments by remixing others (borrowing code from projects in the experiment exchange) 
-or building your own from scratch.
-
-The goal of psiturk was to build the “player” so you can spend more of your time on the
-important part of your research… the experiment (i.e., mix tape)!
 
 ### How do I host a **psiTurk** experiment?
 
