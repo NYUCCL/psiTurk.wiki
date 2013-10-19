@@ -17,6 +17,25 @@ $ mkdir stroopdemo
 $ cd stroopdemo
 ```
 
+Next use the `psiturk-setup-example` command to place fresh copies of the files into this folder:
+
+```shell
+$ psiturk-setup-example
+```
+
+afterward you should have the following listing of files:
+
+```shell
+$ ls -la
+total 16
+drwxr-xr-x   7 gureckis  staff   238 Oct 18 22:05 .
+drwx------  47 gureckis  staff  1598 Oct 18 22:05 ..
+-rw-r--r--   1 gureckis  staff   748 Oct 18 22:05 config.txt
+-rw-r--r--   1 gureckis  staff  3072 Oct 18 22:05 participants.db
+-rw-r--r--   1 gureckis  staff     0 Oct 18 22:05 server.log
+drwxr-xr-x   7 gureckis  staff   238 Oct 18 22:05 static
+drwxr-xr-x  14 gureckis  staff   476 Oct 18 22:05 templates
+```
 - Load demo code
 - Launch dashboard
 - Setup
