@@ -1,6 +1,6 @@
 ### Creating the psiTurk object
 
-A **psiTurk** object must be created at the beginning of your experiment in order to use the Javascript library.
+A `psiturk` object must be created at the beginning of your experiment in order to use the Javascript library.
 
 ```javascript
 // Create the psiturk object
@@ -30,7 +30,7 @@ questiondata: {}
 eventdata: []
 ```
 
-These variables are either set during initialization or using the methods of the **psiTurk** object. However, since `taskdata` is a Backbone model, you can always access their values directly using the Backbone `set` and `get` methods, which may be useful for debugging. For example:
+These variables are either set during initialization or using the methods of the `psiturk` object. However, since `taskdata` is a Backbone model, you can always access their values directly using the Backbone `set` and `get` methods, which may be useful for debugging. For example:
 
 ```javascript
 psiturk.taskdata.set('condition', 2)
@@ -39,7 +39,7 @@ psiturk.taskdata.get('condition')
 
 ### `psiturk.preloadPages(pagelist)`
 
-For each path in `pagelist`, this will request the html and store in the **psiTurk** object. A given page can then be loaded later using `psiturk.getPage(pagename)`.
+For each path in `pagelist`, this will request the html and store in the `psiturk` object. A given page can then be loaded later using `psiturk.getPage(pagename)`.
 
 Example:
 ```javascript
@@ -78,7 +78,7 @@ Cache each image in `imagelist` for use later.
 
 ### `psiturk.recordTrialData(array)`
 
-Add a single line of data (an array with any number of entries and any type) to the psiturk object. Using this will *not* save this data to the server, for that you must still call `psiturk.saveData()`.
+Add a single line of data (an array with any number of entries and any type) to the `psiturk` object. Using this will *not* save this data to the server, for that you must still call `psiturk.saveData()`.
 
 Example:
 
@@ -102,7 +102,7 @@ psiturk.recordUnstructuredData('age', 24)
 
 ### `psiturk.savedata([callbacks])`
 
-Sync the current psiTurk task data to the database. 
+Sync the current **psiTurk** task data to the database. 
 
 An optional argument `callbacks` can provide functions to run upon success or failure of the saving. 
 
