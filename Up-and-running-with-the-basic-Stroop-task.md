@@ -45,7 +45,7 @@ Next, following the [**psiTurk** philosophy](wiki/Foreword#understanding-the-psi
 $ psiturk
 ```
 
-This should launch your default webbrowser and open the [dashboard].
+This should launch your default webbrowser and open the [[dashboard]].
  
 - Setup
   - Set URL, title, duration, ect.
