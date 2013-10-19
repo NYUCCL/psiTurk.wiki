@@ -45,8 +45,10 @@ Next, following the [**psiTurk** philosophy](wiki/Foreword#understanding-the-psi
 $ psiturk
 ```
 
-This should launch your default webbrowser and open the [[dashboard]].
- 
+This should launch your default webbrowser and open the [[dashboard]].  
+
+If this is your first time running this experiment, you will be asked to enter your AWS credentials.
+
 - Setup
   - Set URL, title, duration, ect.
 - Launch in sandbox (for debugging)
