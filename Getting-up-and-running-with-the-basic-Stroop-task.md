@@ -52,6 +52,9 @@ If this is your first time running this experiment, you will be asked to enter y
 If you are not planning to run this experiment with actual AMT workers, you can skip this step for
 now by pressing "Proceed without login."
 
+### Configure the experiment
+
+The dashboard provide many useful configuration options (incidently, all of these features are also directly editable via the [[config.txt]] file).
 - Setup
   - Set URL, title, duration, ect.
 - Launch in sandbox (for debugging)
