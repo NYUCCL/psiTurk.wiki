@@ -54,7 +54,19 @@ now by pressing "Proceed without login."
 
 ### Configure the experiment
 
-The dashboard provide many useful configuration options (incidently, all of these features are also directly editable via the [[config.txt]] file).
+The dashboard provide many useful configuration options.   In particular, along the left panel you can
+configure
+
+1. Your AWS creditials
+2. The location of your database (e.g., if you choose to use a remote SQL databased instead of the local sqllite approach which is selected by default)
+3. Options for the experiment server (e.g., the port number)
+4. Options for the HIT that you will post to AMT
+5. Info about the experiment (number of conditions, etc...)
+
+
+
+Incidentally, all of these features are also directly editable in plain text via the [[config.txt]] file.  It is best to shutdown the dashboard by pressing cntl-c before editing the config file to avoid conflicts.
+
 - Setup
   - Set URL, title, duration, ect.
 - Launch in sandbox (for debugging)
