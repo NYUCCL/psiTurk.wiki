@@ -47,7 +47,10 @@ $ psiturk
 
 This should launch your default webbrowser and open the [[dashboard]].  
 
-If this is your first time running this experiment, you will be asked to enter your [AWS credentials](wiki/Obtaining-AWS-Credentials) (i.e., your personal access key and secret access key).
+If this is your first time running this experiment, you will be asked to enter your [AWS credentials](wiki/Obtaining-AWS-Credentials) (i.e., your personal access key and secret access key). 
+
+If you are not planning to run this experiment with actual AMT workers, you can skip this step for
+now by pressing "Proceed without login."
 
 - Setup
   - Set URL, title, duration, ect.
