@@ -8,7 +8,7 @@ The Stroop effect is the finding that people show interference from reading whil
 
 ### Load the demo code
 
-The first step is to obtain the archive of code and resource specific to the Stroop demo.  For most experiments you can download an archive from the **psiTurk** [experiment exchange](http://psiturk.org/ee).  However, the stroop demo comes bundled within the `psiturk` command line tool.
+The first step is to obtain the archive of code and resources specific to the Stroop demo.  For most experiments you can download an archive from the **psiTurk** [experiment exchange](http://psiturk.org/ee).  However, the stroop demo comes bundled within the `psiturk` command line tool.
 
 First create a new folder on your computer to hold the files:
 
