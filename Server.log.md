@@ -1,0 +1,1 @@
+Server.log stores all the error messages from the server. In OSX, this file will open in console.app. 
