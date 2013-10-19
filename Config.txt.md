@@ -1,4 +1,4 @@
-Config.txt stores all **psiTurk's** configuration info. You can edit this file directly instead of using dashboard, but unpredictable results can occur by using both simultaneously. 
+Config.txt stores all **psiTurk's** configuration info. You can edit this file directly instead of using dashboard, but unpredictable results can occur by using them both simultaneously. 
 
 ## AWS Access
 - aws_access_key_id: AWS access key provided by Amazon
@@ -11,11 +11,11 @@ Config.txt stores all **psiTurk's** configuration info. You can edit this file d
 - question_url: URL pointing to experiment's server
 - max_assignments: number of participants
 - hit_lifetime: time for ad to run on MTurk
-- reward: pay in dollars 
+- reward: pay in dollars for each HIT
 - duration: max time to perform task, in hours
 - us_only: {1, 0} 1 for US only, 0 for global 
-- approve_requirement = [1, 100] workers percentage of previously accepted HITs
-- using_sandbox = {True, False} test experiment in sandbox
+- approve_requirement = [1, 100] workers' percentage of previously accepted HITs
+- using_sandbox = {True, False} True for debugging in sandbox, False for the live Amazon server. 
 
 ## Database Parameters
 - database_url: URL of database
