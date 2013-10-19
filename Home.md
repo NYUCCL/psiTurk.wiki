@@ -18,6 +18,9 @@ User's Guide
       - [Linux](wiki/Getting-psiTurk-installed-on-your-computer#linux)
       - [Windows](wiki/Getting-psiTurk-installed-on-your-computer#windows)
       - [Cloud (Experimental)](wiki/Getting-psiTurk-installed-on-your-computer#wiki-cloud)
+- [[Getting setup with Amazon Mechanical Turk]]
+   - [[Obtaining AWS credentials]]
+   - [[Creating a AMT Requester account]] 
 - [[Quickstart]]
 - [[Step-by-step tutorials]]
   - [[Up and running with the basic Stroop task]]
