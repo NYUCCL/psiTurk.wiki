@@ -47,20 +47,20 @@ User's Guide
 - [[FAQ]]
 
 API Reference
-====================
+=============
 
 - [[psiTurk API]]
-   * [Creating the psiTurk object](wiki/Javascript-api#creating-the-psiturk-object)
-   * [psiturk.taskdata](wiki/Javascript-api#psiturktaskdata)
-   * [psiturk.preloadPages](wiki/Javascript-api#psiturkpreloadpagespagelist)
-   * [psiturk.getPage](wiki/Javascript-api#psiturkgetpagepagename)
-   * [psiturk.showPage](wiki/Javascript-api#psiturkshowpagepagename)
-   * [psiturk.preloadImages](wiki/Javascript-api#psiturkpreloadimagesimagelist)
-   * [psiturk.recordTrialData](wiki/Javascript-api#psiturkrecordtrialdataarray)
-   * [psiturk.recordUnstructuredData](wiki/Javascript-api#psiturkrecordunstructureddatafield-value)
-   * [psiturk.saveData](wiki/Javascript-api#psiturksavedatacallbacks)
-   * [psiturk.finishInstructions](wiki/Javascript-api#psiturkfinishinstructions)
-   * [psiturk.teardownTask](wiki/Javascript-api#psiturkteardowntask)
+   * [Creating the psiTurk object](wiki/psiTurk-API#creating-the-psiturk-object)
+   * [psiturk.taskdata](wiki/psiTurk-API#psiturktaskdata)
+   * [psiturk.preloadPages](wiki/psiTurk-API#psiturkpreloadpagespagelist)
+   * [psiturk.getPage](wiki/psiTurk-API#psiturkgetpagepagename)
+   * [psiturk.showPage](wiki/psiTurk-API#psiturkshowpagepagename)
+   * [psiturk.preloadImages](wiki/psiTurk-API#psiturkpreloadimagesimagelist)
+   * [psiturk.recordTrialData](wiki/psiTurk-API#psiturkrecordtrialdataarray)
+   * [psiturk.recordUnstructuredData](wiki/psiTurk-API#psiturkrecordunstructureddatafield-value)
+   * [psiturk.saveData](wiki/psiTurk-API#psiturksavedatacallbacks)
+   * [psiturk.finishInstructions](wiki/psiTurk-API#psiturkfinishinstructions)
+   * [psiturk.teardownTask](wiki/psiTurk-API#psiturkteardowntask)
 - Routes
    * [[/inexp]]
    * etc...
