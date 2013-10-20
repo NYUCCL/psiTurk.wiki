@@ -35,6 +35,11 @@ User's Guide
     - [[psiturk.js]]
     - [[task.js]]
     - [[utils.js]]
+- [[Configuring psiTurk]]
+    - [[Dashboard]]
+    - [[Command line interface]]
+        - [[createHIT]]
+        - [[checkBalance]]
 - [[Recording and saving data]] (Doug)
 - [[Crediting participants]] (Jay)
   - [[Via dashboard]]
