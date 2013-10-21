@@ -4,7 +4,7 @@ There are three kinds of datasets that psiTurk will produce:
 
 1. Unstructured (field, value) pairs
 
-1. Events
+1. Browser events
 
 
 ### Recording trial data
