@@ -39,10 +39,11 @@ It's up to you how often `psiturk.saveData()` syncs the task data to the server 
 
 ### Event data
 
-For the third dataset 
+The third dataset is generated automatically without any input from the experiment, and is used to track special kinds of events that occur as a worker is interacting with the page. Currently, this includes:
 
-The third dataset that is 
+1. "resize" events: when the worker changes the size of their browser window (the first value recorded is the initial size of the window)
 
+1. "focus" events: when the worker switches to and from a different browser window or application. If the worker leaves the experiment window, a "focus off" event is recorded; when they return a "focus on" event is recorded.
 
 
 ### Retrieving datasets
