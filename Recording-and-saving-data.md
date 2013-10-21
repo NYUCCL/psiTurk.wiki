@@ -37,7 +37,7 @@ It's important to remember that `psiturk.recordTrialData` and `psiturk.recordUns
 It's up to you how often `psiturk.saveData()` syncs the task data to the server (e.g., after every block, or once at the end of the experiment). Using `saveData` frequently will limit the loss of data if the participant runs into an error, but keep in mind that it involves a new request to the server each time it is called. 
 
 
-### Event data
+### Browser event data
 
 The third dataset is generated automatically without any input from the experiment, and is used to track special kinds of events that occur as a worker is interacting with the page. Currently, this includes:
 
