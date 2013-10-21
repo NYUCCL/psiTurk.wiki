@@ -1,3 +1,12 @@
+There are three kinds of datasets that psiTurk will produce:
+
+1. Trial-by-trial log file
+
+1. Unstructured (field, value) pairs
+
+1. Events
+
+
 ### Recording trial data
 
 The first dataset that will be produced by your experiment will be a simple log file, which you add to a single line at a time. In order to add a line of data to the log, use `psiturk.recordTrialData`:
@@ -21,7 +30,7 @@ psiturk.recordUnstructuredData('response', 'yes')
 Like the trial-by-trial data, it is up to you to decide whether or not to use this function. For some kinds of experiments (like simple surveys), this might be the only function you need. Whatever data is added using `psiturk.recordUnstructuredData` can then be downloaded as a separate CSV file.
 
 
-### Saving the data
+### Saving the data 
 
 It's important to remember that `psiturk.recordTrialData` and `psiturk.recordUnstructuredData` only modify the psiturk object on the client side. If you want to save the data that has been accumulated to the server, you must call `psiturk.saveData()`. 
 
@@ -30,7 +39,10 @@ It's up to you how often `psiturk.saveData()` syncs the task data to the server 
 
 ### Event data
 
+For the third dataset 
+
+The third dataset that is 
 
 
 
-### Retrieving the data
+### Retrieving datasets
