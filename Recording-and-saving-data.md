@@ -11,16 +11,25 @@ The list of values that you supply to `recordTrialData` will then be appended to
 
 ### Recording unstructured data
 
-In addition to trial by trial data, there is often a need to record data in the form of (field, value) pairs. 
+In addition to trial by trial data, there is often a need to record information about a participant in the form of (field, value) pairs, for which you can use `psiturk.recordUnstructuredData`:
+
+```javascript
+psiturk.recordUnstructuredData('age', 24)
+psiturk.recordUnstructuredData('response', 'yes')
+```
+
+Like the trial-by-trial data, it is up to you to decide whether or not to use this function. For some kinds of experiments (like simple surveys), this might be the only function you need. Whatever data is added using `psiturk.recordUnstructuredData` can then be downloaded as a separate CSV file.
 
 
 ### Saving the data
 
-It's important to remember that `psiturk.recordTrialData` and `psiturk.recordUnstructuredData` only modify the psiturk object on the client side. If you want to save whatever data has been accumulated to the server, you must call `psiturk.saveData()`. 
+It's important to remember that `psiturk.recordTrialData` and `psiturk.recordUnstructuredData` only modify the psiturk object on the client side. If you want to save the data that has been accumulated to the server, you must call `psiturk.saveData()`. 
 
 It's up to you how often `psiturk.saveData()` syncs the task data to the server (e.g., after every block, or once at the end of the experiment). Using `saveData` frequently will limit the loss of data if the participant runs into an error, but keep in mind that it involves a new request to the server each time it is called. 
 
+
 ### Event data
+
 
 
 
