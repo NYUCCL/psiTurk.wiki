@@ -40,8 +40,8 @@ User's Guide
     - [[Command line interface]]
         - [[createHIT]]
         - [[checkBalance]]
-- [[Recording and saving data]] (Doug)
-- [[Crediting participants]] (Jay)
+- [[Recording and saving data]]
+- [[Crediting participants]]
   - [[Via dashboard]]
   - [[Via AMT site]]
   - [[How much should I pay?]]
