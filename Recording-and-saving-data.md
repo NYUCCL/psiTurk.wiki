@@ -1,4 +1,4 @@
-There are three kinds of datasets that psiTurk will produce:
+There are three kinds of datasets that **psiTurk** will produce:
 
 1. Trial-by-trial log file
 
@@ -15,7 +15,7 @@ The first dataset that will be produced by your experiment will be a simple log 
 psiturk.recordTrialData(['this', 'is', 1, 'line'])
 ```
 
-The list of values that you supply to `recordTrialData` will then be appended to the log. It is up to you how to structure those lists; when you are ready to analyze the data, the log will be provided as a CSV file that you will then have to parse as part of your analysis.
+The list of values that you supply to `recordTrialData` will then be appended to the log. It is up to you how to structure those lists; when you are ready to analyze the data, the log will be provided as a CSV file that you will then have to parse as part of your analysis. You can export the CSV file using the [[Dashboard]]'s export data function. 
 
 
 ### Recording unstructured data
@@ -32,7 +32,7 @@ Like the trial-by-trial data, it is up to you to decide whether or not to use th
 
 ### Saving the data 
 
-It's important to remember that `psiturk.recordTrialData` and `psiturk.recordUnstructuredData` only modify the psiturk object on the client side. If you want to save the data that has been accumulated to the server, you must call `psiturk.saveData()`. 
+It's important to remember that `psiturk.recordTrialData` and `psiturk.recordUnstructuredData` only modify the `psiturk` object on the client side. If you want to save the data that has been accumulated to the server, you must call `psiturk.saveData()`. 
 
 It's up to you how often `psiturk.saveData()` syncs the task data to the server (e.g., after every block, or once at the end of the experiment). Using `saveData` frequently will limit the loss of data if the participant runs into an error, but keep in mind that it involves a new request to the server each time it is called. 
 
