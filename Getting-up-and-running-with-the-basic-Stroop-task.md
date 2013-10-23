@@ -81,6 +81,18 @@ After you have experimented with this, leave the experiment server running and c
 
 Frequently you would like to test your experiment in your browser locally without involving Amazon's servers at all.  To do so, ensure that the experiment server is running (green indicator light in the dashboard).  Then click on the "Dashboard" tab.  In the upper right corner of that tab is a button that says "Test".  If you click this button, a new window will open in your browser pointing at your current experiment.  
 
+The URL string for this will look something like this:
+
+```
+http://localhost:22362/mturk?assignmentId=debug1382500678820&hitId=debug1382500678820&workerId=debug1382500678820
+```
+
+The `http://localhost:22362/mturk` part is set in the configuration options under "HIT Config" in the field "Ad URL".  The default value, `http://localhost:22362/mturk` is a special term that refer to your own computer.  If you wanted to run this experiment publically you would want to change this option to the public hostname or ip address of your computer.  For example, if your laptop or desktop computer had a static ip address of research.uni.edu, you'd want to change the "Ad URL" to `http://research.uni.edu/mturk'.
+
+The remaining part of the URL created random (i.e., fake) identifiers which stand-in for the values that Amazon provides identifying the user, hit, etc...
+
+
+
 - Setup
   - Set URL, title, duration, ect.
 - Launch in sandbox (for debugging)
