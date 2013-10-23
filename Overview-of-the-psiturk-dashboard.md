@@ -1,6 +1,5 @@
-The dashboard provide many useful configuration options and provides information about your current account balance with Amazon, your currently posted hits, etc...  See [[Overview of the psiTurk dashboard]] for a general introduction to the dashboard features and how it helps you. 
+The dashboard provide many useful configuration options and provides information about your current account balance with Amazon, your currently posted hits, etc...  
 
-I
 
 1. Your AWS creditials
 2. The location of your database (e.g., if you choose to use a remote SQL databased instead of the local sqllite approach which is selected by default)
