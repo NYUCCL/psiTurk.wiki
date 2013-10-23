@@ -87,14 +87,16 @@ The URL string for this will look something like this:
 http://localhost:22362/mturk?assignmentId=debug1382500678820&hitId=debug1382500678820&workerId=debug1382500678820
 ```
 
-The `http://localhost:22362/mturk` part is set in the configuration options under "HIT Config" in the field "Ad URL".  The default value, `http://localhost:22362/mturk` is a special term that refer to your own computer.  If you wanted to run this experiment publically you would want to change this option to the public hostname or ip address of your computer.  For example, if your laptop or desktop computer had a static ip address of research.uni.edu, you'd want to change the "Ad URL" to `http://research.uni.edu/mturk'.
+The `http://localhost:22362/mturk` part is set in the configuration options under "HIT Config" in the field "Ad URL".  The default value, `http://localhost:22362/mturk` is a special term that refer to your own computer.  If you wanted to run this experiment publically you would want to change this option to the public hostname or ip address of your computer.  For example, if your laptop or desktop computer had a static ip address of research.uni.edu, you'd want to change the "Ad URL" to `http://research.uni.edu/mturk`.
 
-The remaining part of the URL created random (i.e., fake) identifiers which stand-in for the values that Amazon provides identifying the user, hit, etc...
+The remaining part of the URL created random (i.e., fake) identifiers which stand-in for the values that Amazon provides identifying the user, hit, etc...  Since by default psiTurk does not allow individuals to take the same experiment more than once (it checks for you to see if the worker has already completed the task or read too far into the instructions) these random values are helpful during debugging.  
 
 
+The first page that you see in the experiment looks something like this:
 
-- Setup
-  - Set URL, title, duration, ect.
+
+This is the page the AMT worker would see when they first accept the hit.  When you click the link on that page to being, a full screen window will open up which will run  the experiment.  You can test it now if you like just to get a sense of things.  If you want to stop midway through that is no problem.  Just close that browser window.  Press the "Test" button again will open a new browser window and let you repeat the process.
+
 - Launch in sandbox (for debugging)
 - Check HIT at workersandbox.mturk.com
 - Run self in experiment
