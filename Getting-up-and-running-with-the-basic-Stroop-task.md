@@ -80,8 +80,11 @@ scenario, the database could become corrupted, resulting in data loss.  Thus, we
 
 For the purposes of this tutorial, however, the default SQLite database will be ok.
 
+Continuing with the dashboard interface, the "Server" option allows you to configure the **Experiment server** (see [[Types of Server Processes]]).  This is the server that your participants will access when running the experiment.  You can customize the port number and other various options about your experiment here.
 
-Continuing with the dashboard interface, the "Server" option allows you to configure the experiment server (see [[Types of Server Processes]]).
+The "HIT Config" option configures how your [HIT](Foreword#what-is-mechanical-turk) will appear to participants when they are browsing possible jobs to perform.  This includes the title of your task, a short description, keywords, the actual URL that you want to direct participants to (this should ultimately match what you configure under the "Server" options), as well as things like how long each HIT should be available for and what the worker requirements should be like.
+
+The "Expt Info" option lets you configure other options about your experiment.  This includes the cover version (a number that will be stored with your data file and may be helpful in remembering which version of your task the participants actually saw), the number of experimental conditions and counterbalancing conditions (taking advantage of **psiTurk**'s built-in method of randomly assigning participants to conditions as well as if you want to provide a debriefing afterward.
 
   
 
