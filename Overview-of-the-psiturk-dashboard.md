@@ -3,7 +3,7 @@ The dashboard provides many useful configuration options, AMT account informatio
 [[images/dashboard-overview.png]]
 
 ## Top Bar
-The top bar contains central server and database features. The export data dropdown menu provides CSV snapshots of the [[database]] for [[trial data]], [[event data]], and [[questionnaire data]]. The experiment server toggle [turn off?/turn on?] launches/tears down the experiment server. Note, the experiment server must be on, indicated by a green light, to run and test experiments.
+The top bar contains central server and database features. The *export data* dropdown menu provides CSV snapshots of the [[database]] for [[trial data]], [[event data]], and [[questionnaire data]]. The *experiment server toggle* [turn off?/turn on?] launches/tears down the experiment server. Note, the experiment server must be on, indicated by a green light, to run and test experiments.
 
 ## Left Bar
 The first option along the left bar is the *dashboard*, which summaries your current account balance on AMT, currently available HITs, etc. The *Live* and *Sandbox* tabs display the current HITs posted on AMT and AMT Sandbox. The remaining options configure **psiTurk**, as described below.
