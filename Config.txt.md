@@ -1,10 +1,10 @@
 Config.txt stores all **psiTurk's** configuration info. You can edit this file directly instead of using dashboard, but unpredictable results can occur by using them both simultaneously. 
 
-## AWS Access
+### AWS Access
 - aws_access_key_id: AWS access key provided by Amazon
 - aws_secret_access_key: AWS secret access key provided by Amazon
 
-## HIT Configuration
+### HIT Configuration
 - title: experiment name 
 - description: brief description of task
 - keywords: list of keywords
@@ -17,11 +17,11 @@ Config.txt stores all **psiTurk's** configuration info. You can edit this file d
 - approve_requirement = [1, 100] workers' percentage of previously accepted HITs
 - using_sandbox = {True, False} True for debugging in sandbox, False for the live Amazon server. 
 
-## Database Parameters
+### Database Parameters
 - database_url: URL of database
 - table_name: name of table to place experiment data
 
-## Server Parameters
+### Server Parameters
 - host: URL of experiment server
 - port: port of experiment server
 - cutoff_time: max time time to finish task
@@ -32,7 +32,7 @@ Config.txt stores all **psiTurk's** configuration info. You can edit this file d
 - login_username: database login
 - login_pw: database password
 
-## Task Parameters
+### Task Parameters
 - code_version: current version of your code
 - num_conds: number of conditions 
 - num_counters: number of counterbalancing variables 
