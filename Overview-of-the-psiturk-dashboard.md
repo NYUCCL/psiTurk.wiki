@@ -1,6 +1,12 @@
 The dashboard provides many useful configuration options, AMT account information, and tools for paying participants and exporting data. 
 
+
 [[images/dashboard-overview.png]]
+
+## Security
+
+By default, the **psiTurk** dashboard is unprotected, which is generally safe if you're running or testing an experiment locally. However, if you plan to run your experiment on a remote server, protect the dashboard using a username and password. This can be done by adding a username and password under the dashboard section of the `config.txt` file in **psiTurk**'s base directory. Delete these fields to remove the login requirement. 
+
 
 ## Top Bar
 The top bar contains central server and database features. The *export data* dropdown menu provides CSV snapshots of the [[database]] for [[trial data]], [[event data]], and [[questionnaire data]]. The *experiment server toggle* [turn off?/turn on?] launches/tears down the experiment server. Note, the experiment server must be on, indicated by a green light, to run and test experiments.
