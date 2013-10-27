@@ -1,4 +1,4 @@
-Explore *psiTurk* with eight easy steps:
+Explore **psiTurk** with eight easy steps:
 
   1. Sign up for an AWS account, available [here](http://aws.amazon.com/).
   2. Sign up for a Mechanical Turk requester account, available [here](https://requester.mturk.com/).
