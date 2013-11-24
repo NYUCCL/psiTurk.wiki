@@ -55,6 +55,7 @@ Type "help" for more information.
 [psiTurk server:off mode:sdbx #HITs:0]$ 
 ```
 
+The psiTurk shell prompt displays several useful pieces of information: whether the experiment server is on, whether you are in sandbox or live mode, and how many hits are online in your current mode (more on all of these below). While in the psiTurk shell, all commands entered will be executed by psiTurk. To exit the shell, type `quit`.
 ### Start/stop the experiment server
 
 Starting the experiment server is as simple as typing `start_server`:
