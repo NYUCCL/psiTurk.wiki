@@ -27,6 +27,7 @@ User's Guide
   - [[Overview of the psiTurk dashboard]]
   - [[Overview of the command line interface]]
   - [[Getting up and running with the basic Stroop task]]
+  - [[Getting up and running with the basic Stroop task (using psiTurk shell)]]
   - [[Decomposing the Stroop task]]
 - [[Anatomy of a project]]
     - [[config.txt]]
