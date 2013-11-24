@@ -124,7 +124,7 @@ duration of hit (in hours)? 4
 [psiTurk server:on mode:sdbx #HITs:1]$ 
 ```
 
-You can also run create_hit non-interactively by providing arguments when you run the command, for example `create_hit 10 1.00 4`
+You can also run `create_hit` non-interactively by providing arguments when you run the command, for example `create_hit 10 1.00 4`
 
 You should now see the number "1" next to "#HITs:" in the psiTurk prompt, denoting that you have one active HIT in the worker sandbox. If you type the command `list_active_hits`, you should see a description of your HIT.
 ### approve/reject workers
