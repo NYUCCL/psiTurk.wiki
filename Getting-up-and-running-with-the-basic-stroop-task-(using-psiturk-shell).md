@@ -90,7 +90,7 @@ This is the page the AMT worker would see when they first accept the hit.  When 
 
 ### Launch in mturk sandbox
 
-Now that you've tested the experiment locally, you may want to see how it would appear on mturk before running it live with paid workers. Amazon offers this ability through the [worker sandbox](http://workersandbox.mturk.com)
+Now that you've tested the experiment locally, you may want to see how it would appear on mturk before running it live with paid workers. Amazon offers this ability through the [worker sandbox](http://workersandbox.mturk.com), a simulated environment that allows developers to test their hits.
 
 ### approve/reject workers
 
