@@ -45,7 +45,7 @@ The default config.txt file is already mostly configured to help you test the St
 
 
 ### Launch the psiTurk shell
-All user commands to psiTurk, such as creating a HIT, launching the experiment server, or approving workers, are issued through the psiTurk shell. To open the shell, run `psiturk-shell` in the current folder. You should see something like this:
+All user commands to psiTurk, such as creating a HIT, launching the experiment server, or approving workers, are issued through the psiTurk shell. To open the shell, run `psiturk-shell` in the current folder. You should see something like this (though probably colorized on your display):
 
 
 ```shell
