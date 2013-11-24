@@ -77,7 +77,7 @@ Now serving on http://localhost:22362
 [psiTurk server:on mode:sdbx #HITs:0]$ 
 ```
 
-Note that the command prompt has changed from showing `server:off` to `server:on` (and also changed form red to green on colorized terminals). You can start or stop the server at any time using the `start_server` and `stop_server` commands. Typically you want to have the server running when you are testing code, testing on the AMT "sandbox", or running your actual experiment.  If the server stops when running your actual experiment, Internet users will no longer be able to participate in your experiment *even if* you still have HITs posted on AMT's website.  Thus, you should think of the experiment server as meaning you experiment is current "live."
+Note that the command prompt has changed from showing `server:off` to `server:on` (and also changed form red to green on colorized terminals). You can start or stop the server at any time using the `start_server` and `stop_server` commands. Typically you want to have the server running when you are testing locally, testing on the AMT "sandbox", or running your actual experiment.  If the server stops when running your actual experiment, Internet users will no longer be able to participate in your experiment *even if* you still have HITs posted on AMT's website.  Thus, you should think of the experiment server as meaning you experiment is current "live."
 
 ### Test the experiment locally
 
@@ -98,7 +98,7 @@ This is the page the AMT worker would see when they first accept the hit.  When 
 
 ### Export experiment data
 
-### Launch in mturk sandbox
+### Launch in AMT sandbox
 
 Now that you've tested the experiment locally, you may want to see how it would appear on mturk before running it live with paid workers. Amazon offers this ability through the [worker sandbox](http://workersandbox.mturk.com), a simulated environment that allows developers to test their HITs.
 
