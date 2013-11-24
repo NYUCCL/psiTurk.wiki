@@ -127,6 +127,11 @@ duration of hit (in hours)? 4
 You can also run `create_hit` non-interactively by providing arguments when you run the command, for example `create_hit 10 1.00 4`
 
 You should now see the number "1" next to "#HITs:" in the psiTurk prompt, denoting that you have one active HIT in the worker sandbox. If you type the command `list_active_hits`, you should see a description of your HIT.
+
+To test your HIT, go to the [worker sandbox](http://workersandbox.mturk.com) and search for your HIT by entering the name of your requester account in the search bar. You should see something like this:
+
+Click "view a HIT in this group" to open a hit. You should see an ad for your HIT appear on the screen. Click "accept HIT", then click the link in the HIT ad to open the experiment in a full-screen window. 
+
 ### approve/reject workers
 
 ### Launch live experiment on mturk
