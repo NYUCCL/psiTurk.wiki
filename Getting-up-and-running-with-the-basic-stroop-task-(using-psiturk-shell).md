@@ -4,9 +4,9 @@ Perhaps the best way to learn about **psiTurk** is to go through the steps of co
 
 **Currently, psiTurk shell is only available on the dev branch.** To install from dev, issue the following commands in your terminal:
 ```bash
-git clone -b dev git@github.com:NYUCCL/psiTurk.git 
-cd psiTurk
-sudo python setup.py install
+$ git clone -b dev git@github.com:NYUCCL/psiTurk.git 
+$ cd psiTurk
+$ sudo python setup.py install
 ```
 
 \*Note, if you've installed **psiTurk** in the past you'll first need to run `pip uninstall psiturk`.
