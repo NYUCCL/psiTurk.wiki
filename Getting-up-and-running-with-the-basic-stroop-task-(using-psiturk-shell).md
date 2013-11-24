@@ -94,7 +94,7 @@ The remaining part of the URL created random (i.e., fake) identifiers which stan
 The first page that you see in the experiment looks something like this:
 
 
-This is the page the AMT worker would see when they first accept the hit.  When you click the link on that page to being, a full screen window will open up which will run the experiment.  You can test it now if you like just to get a sense of things.  If you want to stop midway through that is no problem.  Just close that browser window.  Press the "Test" button again will open a new browser window and let you repeat the process.
+This is the page the AMT worker would see when they first accept the hit.  When you click the link, a full screen window will open up which will run the experiment.  You can test it now if you like just to get a sense of things.  If you want to stop midway through that is no problem.  Just close that browser window.  Running `debug` again will open a new browser window and let you repeat the process.
 
 ### Export experiment data
 
@@ -102,6 +102,31 @@ This is the page the AMT worker would see when they first accept the hit.  When 
 
 Now that you've tested the experiment locally, you may want to see how it would appear on mturk before running it live with paid workers. Amazon offers this ability through the [worker sandbox](http://workersandbox.mturk.com), a simulated environment that allows developers to test their HITs.
 
+To create a hit in the worker sandbox, first check that the server is on and that you are in sandbox mode; the psiTurk prompt should say *on* next to server and *sdbx* next to mode. If you are in *live* mode, enter the command `mode` to switch to sandbox mode.
+
+To create a hit, enter the command `create_hit`, and then answer the prompts to set up the HIT. Your choices for the prompt answers are arbitrary for now, since the HIT won't be completed by real workers:
+
+```shell
+[psiTurk server:on mode:sdbx #HITs:0]$ create_hit
+number of participants? 10
+reward per HIT? 1.00
+duration of hit (in hours)? 4
+*****************************
+  Creating sandbox HIT
+    HITid:  28K4SMEZZ2MI004SE8G9138T8GVL4Z
+    Max workers: 10
+    Reward: $1.00
+    Duration: 4 hours
+    Fee: $1.00
+    ________________________
+    Total: $11.00
+  Ad for this HIT now hosted at: http://psiturk.org/ad/65?assignmentId=debugNJ7917&hitId=debugUD88IS
+[psiTurk server:on mode:sdbx #HITs:1]$ 
+```
+
+You can also run create_hit non-interactively by providing arguments when you run the command, for example `create_hit 10 1.00 4`
+
+You should now see the number "1" next to "#HITs:" in the psiTurk prompt, denoting that you have one active HIT in the worker sandbox. If you type the command `list_active_hits`, you should see a description of your HIT.
 ### approve/reject workers
 
 ### Launch live experiment on mturk
