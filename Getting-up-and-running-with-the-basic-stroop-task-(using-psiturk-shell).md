@@ -93,6 +93,7 @@ The remaining part of the URL created random (i.e., fake) identifiers which stan
 
 The first page that you see in the experiment looks something like this:
 
+[[images/localAd.png]]
 
 This is the page the AMT worker would see when they first accept the hit.  When you click the link, a full screen window will open up which will run the experiment.  You can test it now if you like just to get a sense of things.  If you want to stop midway through that is no problem.  Just close that browser window.  Running `debug` again will open a new browser window and let you repeat the process.
 
@@ -129,6 +130,8 @@ You can also run `create_hit` non-interactively by providing arguments when you 
 You should now see the number "1" next to "#HITs:" in the psiTurk prompt, denoting that you have one active HIT in the worker sandbox. If you type the command `list_active_hits`, you should see a description of your HIT.
 
 To test your HIT, go to the [worker sandbox](http://workersandbox.mturk.com) and search for your HIT by entering the name of your requester account in the search bar. You should see something like this:
+
+[[images/sandboxListing.png]]
 
 Click "view a HIT in this group" to open a hit. You should see an ad for your HIT appear on the screen. Click "accept HIT", then click the link in the HIT ad to open the experiment in a full-screen window. 
 
