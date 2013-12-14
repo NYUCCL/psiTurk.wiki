@@ -1,5 +1,5 @@
-## Important note
-**psiTurk** is currently undergoing a major update that will break compatibility with past versions.  Documentation is now being updated to refer to the project version in the /dev branch.
+
+WARNING!!!!!!  **psiTurk** is currently undergoing a major update that will break compatibility with past versions.  Documentation is now being updated to refer to the project version in the /dev branch.
 
 ***
 
