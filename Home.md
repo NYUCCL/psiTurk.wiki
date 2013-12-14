@@ -29,7 +29,7 @@ User's Guide
 - [[Quickstart]]
 - [[Step-by-step tutorials]]
   - [[Overview of the command line interface]]
-  - [[Database options]]
+  - [[Configuring databases]]
   - [[Getting up and running with the basic Stroop task]]
   - [[Decomposing the Stroop task]]
 - [[Anatomy of a project]]
