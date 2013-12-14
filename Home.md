@@ -1,6 +1,8 @@
 ## Important note
 **psiTurk** is currently undergoing a major update that will break compatibility with past versions.  Documentation is now being updated to refer to the project version in the /dev branch.
 
+***
+
 Welcome to **psiTurk**'s documentation. To start, you'll first need to install **psiTurk**. Instructions can be found on the [[Getting psiTurk installed on your computer]] page. Afterwards, head over to [[Quickstart]], or for a more detailed tutorial demonstrating how to setup a simple experiment with **psiTurk**, visit [[Getting up and running with the basic Stroop task]]. 
 
 User's Guide
