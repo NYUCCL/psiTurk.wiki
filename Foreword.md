@@ -47,7 +47,7 @@ AMT provides some very basic templates that you can use to design HITs (particul
 1. Run a web server for your experiment
 2. Test your experiment
 3. Interact with AMT to recruit, post HITs, filter, and pay participants (AMT workers) 
-4. Manage and export data
+4. Manage databases and export data
 
 
 **psiTurk** also includes a powerful interactive command interface that lets you manage most of your AMT activity.
