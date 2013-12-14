@@ -1,6 +1,6 @@
 **psiTurk** can be installed on any modern computer which supports Python (<= 2.7).  However, currently **psiTurk** is _not_ supported on Windows ([see below](#windows)).  It works well on most unix variants including Mac OS X, BSD, and Linux.  Installation is *usually* not difficult.
 
-When **psiTurk** is successfully installed, you will simply have a new command line tool available called `psiturk`.  The `psiturk` command provides a number of functions to you including launching the [[Dashboard]] and [[Server]].
+When **psiTurk** is successfully installed, you will simply have a new command line tool available called `psiturk`.  The `psiturk` command provides a number of functions to you including launching the [[Server]] and interacting with the Mechanical Turk and Amazon Web Services (AWS) systems.
 
 ##  Requirements
 
@@ -51,6 +51,20 @@ for the bleeding-edge development version.  If the install was successful you wi
  
     which psiturk
 
+
+###  Updating from a previous version
+
+To avoid compatibility issues, if you upgrade from a previous version it can be useful to first uninstall then reinstall psiturk using the following sequence of commands:
+
+```bash
+$ pip uninstall psiturk
+$ git clone git@github.com:NYUCCL/psiTurk.git 
+$ cd psiTurk
+$ sudo python setup.py install
+```
+
+To use the development tree, the second command should be `git clone -b dev git@github.com:NYUCCL/psiTurk.git`.
+
 ## System-specific notes
 
 ###  Mac OS X
@@ -67,6 +81,7 @@ Apple users will need to install a C compiler via XCode; to do so, install XCode
 **psiTurk** is currently not supported on Windows.  This is due to a technical limitation in the ability to run server processes on Windows.  We currently recommend that Windows users try a cloud-based install such as [openshift](https://www.openshift.com).
 
 <a name="cloud" />
+
 ###  Cloud-based install (experimental)
 
 If your local computer does not support **psiTurk** is it still possible to use the package by using a free hosting solution such as [openshift](https://www.openshift.com/). Begin by creating an account at http://openshift.redhat.com/ and download the command line tools at https://www.openshift.com/developers/rhc-client-tools-install
