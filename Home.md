@@ -1,5 +1,4 @@
-
-WARNING!!!!!!  **psiTurk** is currently undergoing a major update that will break compatibility with past versions.  Documentation is now being updated to refer to the project version in the /dev branch.
+<font color="red">WARNING!!!!!!  **psiTurk** is currently undergoing a major update that will break compatibility with past versions.  Documentation is now being updated to refer to the project version in the /dev branch.  Sorry for confusion, but things will settle down shortly.</font>
 
 ***
 
@@ -29,10 +28,8 @@ User's Guide
    - [[Linking funds]]
 - [[Quickstart]]
 - [[Step-by-step tutorials]]
-  - [[Overview of the psiTurk dashboard]]
   - [[Overview of the command line interface]]
   - [[Getting up and running with the basic Stroop task]]
-  - [[Getting up and running with the basic Stroop task (using psiTurk shell)]]
   - [[Decomposing the Stroop task]]
 - [[Anatomy of a project]]
     - [[config.txt]]
