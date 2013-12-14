@@ -2,7 +2,7 @@ Perhaps the best way to learn about **psiTurk** is to go through the steps of co
 
 ~~This guide assumes that you have already successfully [installed **psiTurk**](wiki/Getting-psiTurk-installed-on-your-computer).~~
 
-**Currently, psiTurk shell is only available on the dev branch.** To install from dev, issue the following commands in your terminal:
+<font color="red">**Currently, psiTurk shell is only available on the dev branch.** To install from dev, issue the following commands in your terminal:</font>
 ```bash
 $ git clone -b dev git@github.com:NYUCCL/psiTurk.git 
 $ cd psiTurk
