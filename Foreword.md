@@ -50,7 +50,7 @@ AMT provides some very basic templates that you can use to design HITs (particul
 4. Manage and export data
 
 
-**psiTurk** also includes a web-based "dashboard" that lets you manage most of your AMT activity with a simple browser-based user interface.
+**psiTurk** also includes a powerful interactive command interface that lets you manage most of your AMT activity.
 
 
 ### How do I host a **psiTurk** experiment?
