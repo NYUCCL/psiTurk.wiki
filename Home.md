@@ -42,7 +42,7 @@ User's Guide
     - [[utils.js]]
 - [[Recording and saving data]]
 - [[Crediting participants]]
-  - [[Via dashboard]]
+  - [[Via interactive shell]]
   - [[Via AMT site]]
   - [[How much should I pay?]]
 - [[Basics and/or references on external libraries]]
