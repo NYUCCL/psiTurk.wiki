@@ -51,6 +51,7 @@ User's Guide
   - [[Underscore]]
   - [[Backbone]]
 - [[FAQ]]
+  - [[Host your own SSL certificate]]
 
 API Reference
 =============
