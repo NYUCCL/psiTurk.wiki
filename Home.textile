@@ -1,4 +1,4 @@
-WARNING!!!!!!  **psiTurk** is currently undergoing a major update that will break compatibility with past versions.  Documentation is now being updated to refer to the project version in the /dev branch.  Sorry for confusion, but things will settle down shortly.  Documentation for the new version is being developed on readthedoc.org: [http://psiturk.readthedocs.org/en/latest/](http://psiturk.readthedocs.org/en/latest/).
+WARNING!!!!!!  **psiTurk** is currently undergoing a major update that will break compatibility with past versions.  Documentation is now being updated to refer to the project version in the /dev branch.  Sorry for confusion, but things will settle down shortly.  Documentation for the new version is being developed [here on readthedocs.org](http://psiturk.readthedocs.org/en/latest/)
 
 ***
 
