@@ -52,6 +52,7 @@ User's Guide
   - [[Backbone]]
 - [[FAQ]]
   - [[Host your own SSL certificate]]
+  - [[Integrate psiTurk with a pre-existing server]]
 
 API Reference
 =============
