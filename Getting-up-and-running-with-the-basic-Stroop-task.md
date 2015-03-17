@@ -63,16 +63,16 @@ Type "help" for more information.
 The **psiTurk** shell prompt displays several useful pieces of information: whether the experiment server is on, whether you are in sandbox or live mode, and how many hits are online in your current mode (more on all of these below). While in the psiTurk shell, all commands entered will be executed by psiTurk. To exit the shell, type `quit`.
 ### Start/stop the experiment server
 
-Starting the experiment server is as simple as typing `start_server`:
+Starting the experiment server is as simple as typing `server on`:
 
 ```shell
-[psiTurk server:off mode:sdbx #HITs:0]$ start_server
+[psiTurk server:off mode:sdbx #HITs:0]$ server on
 Experiment server launching...
 Now serving on http://localhost:22362
 [psiTurk server:on mode:sdbx #HITs:0]$ 
 ```
 
-Note that the command prompt has changed from showing `server:off` to `server:on` (and also changed form red to green on colorized terminals). You can start or stop the server at any time using the `start_server` and `stop_server` commands. Typically you want to have the server running when you are testing locally, testing on the AMT "sandbox", or running your actual experiment.  If the server stops when running your actual experiment, Internet users will no longer be able to participate in your experiment *even if* you still have HITs posted on AMT's website.  Thus, you should think of the experiment server as meaning you experiment is current "live."
+Note that the command prompt has changed from showing `server:off` to `server:on` (and also changed form red to green on colorized terminals). You can start or stop the server at any time using the `server on` and `server off` commands. Typically you want to have the server running when you are testing locally, testing on the AMT "sandbox", or running your actual experiment.  If the server stops when running your actual experiment, Internet users will no longer be able to participate in your experiment *even if* you still have HITs posted on AMT's website.  Thus, you should think of the experiment server as meaning you experiment is current "live."
 
 ### Test the experiment locally
 
