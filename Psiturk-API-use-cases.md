@@ -15,7 +15,8 @@
     * approve / reject
       * by hit
       * by assignment(s)
+      * all unreviewed assignments in the database
     * bonus
       * by hit
       * by assignment(s)
-      
+      * all reviewed but unbonused assignments in the database
